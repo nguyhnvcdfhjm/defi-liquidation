@@ -1,0 +1,7 @@
+node_modules
+cache
+artifacts
+.env
+results/testnet_state_*.json
+results/testnet_localhost.json
+results/testnet_hardhat.json

@@ -1,0 +1,1856 @@
+{
+  "amm": {
+    "summary": {
+      "mode": "amm",
+      "network": "hardhat",
+      "params": {
+        "N": 60,
+        "DEPTH": 1,
+        "SEED": 42,
+        "TICKS": 15,
+        "SHOCK_PCT": 0.35,
+        "GAS_USD": 20,
+        "KAPPA": 0.5,
+        "S": 1,
+        "RECOVERY": 0.08,
+        "ACTIVE_RATIO": 0.3,
+        "MODES": [
+          "amm",
+          "external"
+        ]
+      },
+      "nBorrowers": 60,
+      "liquidationEvents": 179,
+      "stalled": 585,
+      "debtLiquidated": 1285325.0180312807,
+      "indirectShare": 0.49993128051425767,
+      "badDebt": 384678.04115270835,
+      "bonusPaid": 112668.95077375948,
+      "minWBTC": 18068.52951842751,
+      "minLINK": 3.705934531103821,
+      "totalGasUsed": "102057446",
+      "txCount": 1537,
+      "contracts": {
+        "lending": "0x09635F643e140090A9A8Dcd712eD6285858ceBef",
+        "oracle": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+        "usdc": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "pools": {
+          "WETH": "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+          "WBTC": "0xA51c1fc2f0D1a1b8494Ed1FE312d7C3a78Ed91C0",
+          "LINK": "0x3Aa5ebB10DC797CAC828524e59A333d0A371443c"
+        }
+      },
+      "L": 497346.99192646786
+    },
+    "rows": [
+      {
+        "tick": 1,
+        "WETH": 1951.0436355924473,
+        "WBTC": 41349.229621480656,
+        "LINK": 15,
+        "hfBelow1": 21,
+        "liqCum": 10,
+        "badDebt": 0
+      },
+      {
+        "tick": 2,
+        "WETH": 1752.9738516733594,
+        "WBTC": 29811.97715141812,
+        "LINK": 12.961145721729531,
+        "hfBelow1": 41,
+        "liqCum": 31,
+        "badDebt": 0
+      },
+      {
+        "tick": 3,
+        "WETH": 1439.3206141672435,
+        "WBTC": 26582.067019307447,
+        "LINK": 6.683743273729789,
+        "hfBelow1": 60,
+        "liqCum": 72,
+        "badDebt": 0
+      },
+      {
+        "tick": 4,
+        "WETH": 1326.3655066083518,
+        "WBTC": 18068.52951842751,
+        "LINK": 3.705934531103821,
+        "hfBelow1": 60,
+        "liqCum": 129,
+        "badDebt": 11967.25818356698
+      },
+      {
+        "tick": 5,
+        "WETH": 1307.9843208954037,
+        "WBTC": 20047.842391284204,
+        "LINK": 3.9225714721553855,
+        "hfBelow1": 58,
+        "liqCum": 163,
+        "badDebt": 166267.52889803582
+      },
+      {
+        "tick": 6,
+        "WETH": 1335.4916447960966,
+        "WBTC": 22839.543017302338,
+        "LINK": 4.810166882586925,
+        "hfBelow1": 58,
+        "liqCum": 169,
+        "badDebt": 371404.7504094727
+      },
+      {
+        "tick": 7,
+        "WETH": 1370.0044755471695,
+        "WBTC": 25816.989027134117,
+        "LINK": 5.626627968009601,
+        "hfBelow1": 57,
+        "liqCum": 173,
+        "badDebt": 382924.29196660325
+      },
+      {
+        "tick": 8,
+        "WETH": 1412.8504846524534,
+        "WBTC": 28532.169473348546,
+        "LINK": 6.373185218794295,
+        "hfBelow1": 57,
+        "liqCum": 177,
+        "badDebt": 383900.0851602858
+      },
+      {
+        "tick": 9,
+        "WETH": 1455.8875820387136,
+        "WBTC": 31053.46346730191,
+        "LINK": 7.064395417826601,
+        "hfBelow1": 57,
+        "liqCum": 177,
+        "badDebt": 384678.04115270835
+      },
+      {
+        "tick": 10,
+        "WETH": 1495.4764456739472,
+        "WBTC": 33372.73306566533,
+        "LINK": 7.700219467716559,
+        "hfBelow1": 57,
+        "liqCum": 177,
+        "badDebt": 384678.04115270835
+      },
+      {
+        "tick": 11,
+        "WETH": 1530.7101828447,
+        "WBTC": 35506.16888062495,
+        "LINK": 8.28509657491914,
+        "hfBelow1": 57,
+        "liqCum": 178,
+        "badDebt": 384678.04115270835
+      },
+      {
+        "tick": 12,
+        "WETH": 1563.0935849984774,
+        "WBTC": 37468.66306279431,
+        "LINK": 8.823109754531362,
+        "hfBelow1": 57,
+        "liqCum": 179,
+        "badDebt": 384678.04115270835
+      },
+      {
+        "tick": 13,
+        "WETH": 1594.0928949564307,
+        "WBTC": 39273.91376881278,
+        "LINK": 9.318014559290159,
+        "hfBelow1": 57,
+        "liqCum": 179,
+        "badDebt": 384678.04115270835
+      },
+      {
+        "tick": 14,
+        "WETH": 1622.608490320175,
+        "WBTC": 40934.521071874944,
+        "LINK": 9.77326542754715,
+        "hfBelow1": 57,
+        "liqCum": 179,
+        "badDebt": 384678.04115270835
+      },
+      {
+        "tick": 15,
+        "WETH": 1648.8393740331587,
+        "WBTC": 42462.075114031046,
+        "LINK": 10.192039877368282,
+        "hfBelow1": 57,
+        "liqCum": 179,
+        "badDebt": 384678.04115270835
+      }
+    ],
+    "events": [
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 23636.126016531,
+        "bonus": 1890.890081322479,
+        "profit": 1094.406996484755
+      },
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 19782.415770417,
+        "bonus": 1582.5932616333594,
+        "profit": 992.4151999792957
+      },
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 19379.337507186,
+        "bonus": 1550.3470005748823,
+        "profit": 970.1095121131584
+      },
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 16803.25310357231,
+        "bonus": 1344.2602482857874,
+        "profit": 885.6736542922044
+      },
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 15675.513862657994,
+        "bonus": 1254.04110901264,
+        "profit": 841.3490144416028
+      },
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 14574.283079039868,
+        "bonus": 1165.9426463231903,
+        "profit": 796.7469573504422
+      },
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 14143.67038332772,
+        "bonus": 1131.4936306662166,
+        "profit": 775.6353547413455
+      },
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 13335.1940571175,
+        "bonus": 1066.8155245694015,
+        "profit": 740.58654499972
+      },
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 11084.210856451982,
+        "bonus": 886.7368685161564,
+        "profit": 645.1911721599554
+      },
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 10489.063484205275,
+        "bonus": 839.1250787364206,
+        "profit": 616.1787567942429
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 21904.1953179535,
+        "bonus": 1752.335625436277,
+        "profit": 939.8392628939473
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 20041.789789335,
+        "bonus": 1603.3431831468006,
+        "profit": 894.2263415789639
+      },
+      {
+        "tick": 2,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 19143.7573539445,
+        "bonus": 2297.2508824733377,
+        "profit": 1620.5289955725675
+      },
+      {
+        "tick": 2,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 17526.4269455655,
+        "bonus": 2103.171233467856,
+        "profit": 1512.7712068494075
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 16507.6610565835,
+        "bonus": 1320.6128845266794,
+        "profit": 809.1355214001997
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 15264.018456947713,
+        "bonus": 1221.121476555818,
+        "profit": 767.228696672466
+      },
+      {
+        "tick": 2,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 16255.464928763,
+        "bonus": 1950.6557914515597,
+        "profit": 1423.6504861616904
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 11304.693541381817,
+        "bonus": 904.375483310545,
+        "profit": 630.6051133603505
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 11980.496740803885,
+        "bonus": 958.4397392643095,
+        "profit": 651.6617675364196
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 11736.895122055526,
+        "bonus": 938.9516097644428,
+        "profit": 638.2747730921383
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 9374.655403471828,
+        "bonus": 749.9724322777456,
+        "profit": 541.1991528722756
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 10082.213851815344,
+        "bonus": 504.1106925907661,
+        "profit": 361.0837194321648
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 9891.2078852085,
+        "bonus": 494.5603942604248,
+        "profit": 354.7862660934479
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 8741.286115178276,
+        "bonus": 699.3028892142611,
+        "profit": 510.9508791352164
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 9533.723656390566,
+        "bonus": 476.68618281952695,
+        "profit": 343.5974579754038
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 8985.335562334003,
+        "bonus": 449.26677811670015,
+        "profit": 326.535885372592
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 8762.65347627014,
+        "bonus": 438.1326738135067,
+        "profit": 319.1724027994369
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 7338.829112548255,
+        "bonus": 587.106329003861,
+        "profit": 442.9154603404031
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 6667.59702855875,
+        "bonus": 333.37985142793787,
+        "profit": 250.66219296041436
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 6534.933371253509,
+        "bonus": 326.74666856267504,
+        "profit": 245.84606973117116
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 5561.173591453362,
+        "bonus": 278.05867957266855,
+        "profit": 211.1469752641533
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 20210.1735597395,
+        "bonus": 2425.2208271687377,
+        "profit": 1629.7934666268266
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 19583.327908582,
+        "bonus": 2349.9993490298402,
+        "profit": 1578.3932386463784
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 18972.582556217,
+        "bonus": 2276.7099067460404,
+        "profit": 1528.4279703439752
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 18132.0763983935,
+        "bonus": 2175.8491678072205,
+        "profit": 1468.048518675445
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 16922.727470208,
+        "bonus": 2030.7272964249605,
+        "profit": 1389.732008118208
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 16725.8511389445,
+        "bonus": 2007.1021366733366,
+        "profit": 1363.1781722911546
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 12065.14619155494,
+        "bonus": 1447.8175429865914,
+        "profit": 1080.2164557003816
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 15071.356233952,
+        "bonus": 1205.7084987161597,
+        "profit": 732.3876324042776
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 14756.4965635875,
+        "bonus": 1770.7795876305008,
+        "profit": 1233.8314835219826
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 14172.8545208045,
+        "bonus": 1133.8283616643603,
+        "profit": 700.7403935181173
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 11079.152795140108,
+        "bonus": 1329.4983354168144,
+        "profit": 999.3689776861193
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 10604.265736371543,
+        "bonus": 1272.5118883645864,
+        "profit": 961.1123079771241
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 11818.0630082655,
+        "bonus": 590.9031504132745,
+        "profit": 401.6632700497903
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 10772.641941957469,
+        "bonus": 1292.7170330348945,
+        "profit": 966.9606399865861
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 11374.965949287442,
+        "bonus": 1364.995913914494,
+        "profit": 999.8911580255117
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 10952.09765897675,
+        "bonus": 547.6048829488373,
+        "profit": 378.4301670356854
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 8070.113226620506,
+        "bonus": 968.41358719446,
+        "profit": 761.9560874641229
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 9730.366507423723,
+        "bonus": 778.4293205938975,
+        "profit": 548.2975039731482
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 10020.8948946675,
+        "bonus": 501.04474473337723,
+        "profit": 352.43140093665534
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 9571.87867697225,
+        "bonus": 765.7502941577786,
+        "profit": 538.907747561323
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 4886.541476566675,
+        "bonus": 586.3849771880014,
+        "profit": 490.08676142596596
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 8153.620357039184,
+        "bonus": 978.4344428447012,
+        "profit": 763.7346433678404
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 8763.21347278275,
+        "bonus": 701.0570778226192,
+        "profit": 502.5555203294134
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 8655.224899646644,
+        "bonus": 432.76124498233185,
+        "profit": 312.33622288265724
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 8253.83052829175,
+        "bonus": 412.6915264145882,
+        "profit": 299.5968646360343
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 8127.7324643815,
+        "bonus": 650.2185971505214,
+        "profit": 472.5498735816336
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 7179.764779274092,
+        "bonus": 358.98823896370413,
+        "profit": 265.15644295833863
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 7089.765518732086,
+        "bonus": 354.4882759366037,
+        "profit": 261.871315936035
+      },
+      {
+        "tick": 3,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 3946.8341147826895,
+        "bonus": 473.62009377392224,
+        "profit": 400.04798099839354
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 6287.289792163558,
+        "bonus": 314.3644896081778,
+        "profit": 234.71556622393018
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 6032.993063993237,
+        "bonus": 301.64965319966086,
+        "profit": 225.72848572364728
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 5163.474096453862,
+        "bonus": 258.17370482269325,
+        "profit": 194.68507822930405
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 5041.106925907672,
+        "bonus": 252.05534629538306,
+        "profit": 190.09340057460759
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 4945.60394260425,
+        "bonus": 247.2801971302124,
+        "profit": 186.4715379221161
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 4766.861828195283,
+        "bonus": 238.34309140976438,
+        "profit": 179.7698298114101
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 4506.0820437113725,
+        "bonus": 225.3041021855679,
+        "profit": 169.9544571986271
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 4492.6677811670015,
+        "bonus": 224.63338905835008,
+        "profit": 169.35717337879214
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 4381.32673813507,
+        "bonus": 219.06633690675426,
+        "profit": 165.0824211714762
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 3333.798514279375,
+        "bonus": 166.68992571396848,
+        "profit": 124.43912066915527
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 3267.4666856267545,
+        "bonus": 163.37333428133797,
+        "profit": 121.75561350773978
+      },
+      {
+        "tick": 3,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 2780.586795726681,
+        "bonus": 139.02933978633382,
+        "profit": 102.03770140209326
+      },
+      {
+        "tick": 4,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 18158.978609028,
+        "bonus": 2179.077433083359,
+        "profit": 1309.3638517320578
+      },
+      {
+        "tick": 4,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 18121.918318763,
+        "bonus": 2174.6301982515615,
+        "profit": 1277.68555529707
+      },
+      {
+        "tick": 4,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 17286.023331489,
+        "bonus": 2074.3227997786817,
+        "profit": 1222.3430888761104
+      },
+      {
+        "tick": 4,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 15192.633226413,
+        "bonus": 1823.11598716956,
+        "profit": 1127.1793573896175
+      },
+      {
+        "tick": 4,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 14844.1503670055,
+        "bonus": 1781.298044040659,
+        "profit": 1092.3853673333651
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 14771.6184276215,
+        "bonus": 1181.7294742097201,
+        "profit": 702.8702494306344
+      },
+      {
+        "tick": 4,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 14410.990916767,
+        "bonus": 1729.3189100120399,
+        "profit": 1055.0195466199766
+      },
+      {
+        "tick": 4,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 13906.768270792,
+        "bonus": 1668.8121924950392,
+        "profit": 1015.8494535989648
+      },
+      {
+        "tick": 4,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 13596.0250608045,
+        "bonus": 1631.5230072965405,
+        "profit": 983.8788746037699
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 10159.444291726813,
+        "bonus": 812.755543338144,
+        "profit": 558.7416412511466
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 10345.38440601903,
+        "bonus": 827.630752481522,
+        "profit": 561.8267175606197
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 10105.08677986975,
+        "bonus": 808.4069423895799,
+        "profit": 549.1771775986799
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 9791.663954291,
+        "bonus": 783.3331163432813,
+        "profit": 533.93273724561
+      },
+      {
+        "tick": 4,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 9660.4616802655,
+        "bonus": 1159.255401631859,
+        "profit": 798.1858589998556
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 9486.2912781085,
+        "bonus": 758.9033022486801,
+        "profit": 519.0398163049285
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 8686.906810997178,
+        "bonus": 694.9525448797758,
+        "profit": 485.0180752085398
+      },
+      {
+        "tick": 4,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 6706.982962770182,
+        "bonus": 804.8379555324227,
+        "profit": 607.9071917694882
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 7996.957861674072,
+        "bonus": 639.7566289339256,
+        "profit": 454.1708144893737
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 7325.503854019535,
+        "bonus": 586.0403083215624,
+        "profit": 423.0349226724875
+      },
+      {
+        "tick": 4,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 7430.555621309919,
+        "bonus": 891.6666745571893,
+        "profit": 653.7272897983967
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 7747.5483932533925,
+        "bonus": 619.8038714602708,
+        "profit": 439.3949187289627
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 4572.816609150184,
+        "bonus": 548.7379930980233,
+        "profit": 437.89999355283726
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 3996.340691228961,
+        "bonus": 479.56088294747497,
+        "profit": 387.52694846811573
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 7751.7350028745,
+        "bonus": 387.5867501437242,
+        "profit": 280.3154206392883
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 7535.678116976,
+        "bonus": 376.7839058488007,
+        "profit": 273.1749704315507
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 6276.446353884326,
+        "bonus": 502.1157083107473,
+        "profit": 371.2555555191075
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 5909.099959338726,
+        "bonus": 472.7279967470986,
+        "profit": 352.2051220804424
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 7086.42726040225,
+        "bonus": 354.3213630201126,
+        "profit": 258.6273024248467
+      },
+      {
+        "tick": 4,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 4506.503175036636,
+        "bonus": 540.7803810043961,
+        "profit": 430.26365268277186
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 5349.854962007167,
+        "bonus": 427.9883969605726,
+        "profit": 323.01601163360374
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 4744.278268367755,
+        "bonus": 379.54226146942074,
+        "profit": 290.28107889755574
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 4217.561767963974,
+        "bonus": 337.4049414371175,
+        "profit": 260.65170140714145
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 5091.956377208495,
+        "bonus": 407.35651017667897,
+        "profit": 307.58162801525486
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 3342.403652475536,
+        "bonus": 401.0884382970644,
+        "profit": 327.6076985832274
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 5909.03150413275,
+        "bonus": 295.45157520663633,
+        "profit": 219.41618770272362
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 4270.555991347256,
+        "bonus": 341.6444793077808,
+        "profit": 262.7006205344687
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 5476.048829488375,
+        "bonus": 273.80244147441954,
+        "profit": 204.2053443186769
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 2085.331964581907,
+        "bonus": 250.23983574982867,
+        "profit": 206.52898090722647
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 3504.6402759814196,
+        "bonus": 280.37122207851326,
+        "profit": 218.28525669155943
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 3738.628673911197,
+        "bonus": 186.93143369556037,
+        "profit": 139.96475953034997
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 2951.3215454505053,
+        "bonus": 236.1057236360407,
+        "profit": 184.54422060392653
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 3778.530576782702,
+        "bonus": 302.28244614261575,
+        "profit": 233.80165629262456
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 2597.917527225829,
+        "bonus": 207.83340217806608,
+        "profit": 162.08428975161178
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 4297.990321270237,
+        "bonus": 214.89951606351224,
+        "profit": 161.21929227306646
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 876.8704797475349,
+        "bonus": 70.14963837980258,
+        "profit": 45.31356785557182
+      },
+      {
+        "tick": 4,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 2976.3931812174696,
+        "bonus": 238.11145449739797,
+        "profit": 185.5500174942672
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 1268.3953083380163,
+        "bonus": 63.41976541690087,
+        "profit": 37.65669636242069
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 2141.6752144325055,
+        "bonus": 107.08376072162491,
+        "profit": 75.29589780008882
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 583.7491520291446,
+        "bonus": 29.187457601457254,
+        "profit": 6.972636761678814
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 1151.2456971588806,
+        "bonus": 57.56228485794418,
+        "profit": 32.47337613912964
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 2520.553462953836,
+        "bonus": 126.02767314769153,
+        "profit": 91.07908098804592
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 2030.8522286319273,
+        "bonus": 101.54261143159579,
+        "profit": 70.58097816165605
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 2383.4309140976416,
+        "bonus": 119.17154570488219,
+        "profit": 85.36568924497942
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 2201.76331707039,
+        "bonus": 110.08816585351951,
+        "profit": 77.76345498243973
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 1838.7003819290019,
+        "bonus": 91.93501909644988,
+        "profit": 62.37448236130308
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 1236.4863692031906,
+        "bonus": 61.824318460159475,
+        "profit": 36.22067432145741
+      },
+      {
+        "tick": 4,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 553.0802361255107,
+        "bonus": 27.65401180627555,
+        "profit": 5.569233156854352
+      },
+      {
+        "tick": 5,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 5786.745593202993,
+        "bonus": 694.4094711843591,
+        "profit": 545.0513180541766
+      },
+      {
+        "tick": 5,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 3818.5397626915756,
+        "bonus": 458.2247715229887,
+        "profit": 376.43152047103285
+      },
+      {
+        "tick": 5,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 3714.0120120106885,
+        "bonus": 445.6814414412829,
+        "profit": 366.33660056009376
+      },
+      {
+        "tick": 5,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 2912.3362862254316,
+        "bonus": 349.48035434705207,
+        "profit": 290.4800075420785
+      },
+      {
+        "tick": 5,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 1996.2133201132606,
+        "bonus": 239.5455984135915,
+        "profit": 198.94970216433376
+      },
+      {
+        "tick": 5,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 7385.80921381075,
+        "bonus": 369.29046069053675,
+        "profit": 266.5896715288909
+      },
+      {
+        "tick": 5,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 234.1374813067502,
+        "bonus": 28.096497756810038,
+        "profit": 7.116467854094935
+      },
+      {
+        "tick": 5,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 7108.512035024093,
+        "bonus": 355.42560175120434,
+        "profit": 257.53814229156797
+      },
+      {
+        "tick": 5,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 590.2597999278718,
+        "bonus": 70.83117599134448,
+        "profit": 47.619695717349714
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 4774.15480286924,
+        "bonus": 381.9323842295389,
+        "profit": 293.59246798235836
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 4308.349340699553,
+        "bonus": 344.66794725596446,
+        "profit": 267.1641543039077
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 2739.0181542530995,
+        "bonus": 219.1214523402482,
+        "profit": 172.42068948097085
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 1907.2690464594252,
+        "bonus": 228.87228557513117,
+        "profit": 189.66968268356914
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 1986.1304968617947,
+        "bonus": 238.33565962341527,
+        "profit": 197.70832816534949
+      },
+      {
+        "tick": 5,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 542.8911251802512,
+        "bonus": 65.14693502163016,
+        "profit": 42.2688391050782
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 2560.99973805564,
+        "bonus": 307.31996856667683,
+        "profit": 255.37084171162542
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 1868.548786898445,
+        "bonus": 224.22585442781292,
+        "profit": 185.39109883501305
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 819.5961138215473,
+        "bonus": 98.35153365858571,
+        "profit": 73.15908663012306
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 3526.490565677716,
+        "bonus": 282.1192452542173,
+        "profit": 221.0166655554799
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 2232.7889242703573,
+        "bonus": 267.9346709124429,
+        "profit": 222.36922617150958
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 2737.464298488134,
+        "bonus": 328.4957158185762,
+        "profit": 271.9944036142206
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 439.5678385609841,
+        "bonus": 52.74814062731815,
+        "profit": 30.555491669727985
+      },
+      {
+        "tick": 5,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 3875.86750143725,
+        "bonus": 193.79337507186256,
+        "profit": 144.9060724207984
+      },
+      {
+        "tick": 5,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 3767.839058488,
+        "bonus": 188.3919529244008,
+        "profit": 140.69509352452633
+      },
+      {
+        "tick": 5,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 980.308631804166,
+        "bonus": 49.01543159020821,
+        "profit": 24.848494642126752
+      },
+      {
+        "tick": 5,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 2614.86692948852,
+        "bonus": 209.18935435908134,
+        "profit": 164.23950522724726
+      },
+      {
+        "tick": 5,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 341.2868594034327,
+        "bonus": 27.302948752274688,
+        "profit": 5.913388279131482
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 1041.716451920177,
+        "bonus": 125.00597423042132,
+        "profit": 97.48841887744652
+      },
+      {
+        "tick": 5,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 2954.515752066375,
+        "bonus": 147.72578760331817,
+        "profit": 108.62887447819048
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 513.082844545922,
+        "bonus": 61.56994134551064,
+        "profit": 38.8663092005246
+      },
+      {
+        "tick": 5,
+        "group": 1,
+        "asset": "LINK",
+        "debtCovered": 240.11484795129243,
+        "bonus": 28.813781754155087,
+        "profit": 7.791875040453277
+      },
+      {
+        "tick": 5,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 1312.7688239768743,
+        "bonus": 105.02150591815007,
+        "profit": 76.575211301727
+      },
+      {
+        "tick": 5,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 617.2060407462096,
+        "bonus": 30.860302037310362,
+        "profit": 8.486424528909197
+      },
+      {
+        "tick": 5,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 511.2022622411068,
+        "bonus": 25.560113112055262,
+        "profit": 3.654836080806433
+      },
+      {
+        "tick": 6,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 1799.8849437259403,
+        "bonus": 143.99079549807516,
+        "profit": 110.97895461034136
+      },
+      {
+        "tick": 6,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 2683.9246899830073,
+        "bonus": 214.71397519864058,
+        "profit": 170.02240336210298
+      },
+      {
+        "tick": 6,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 3692.904606905375,
+        "bonus": 184.64523034526883,
+        "profit": 137.99347103510627
+      },
+      {
+        "tick": 6,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 3554.2560175120466,
+        "bonus": 177.71280087560308,
+        "profit": 132.54829163933164
+      },
+      {
+        "tick": 6,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 2235.7801654568652,
+        "bonus": 111.78900827284315,
+        "profit": 79.19047482862834
+      },
+      {
+        "tick": 6,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 935.0311876486426,
+        "bonus": 74.80249501189144,
+        "profit": 49.813749749474255
+      },
+      {
+        "tick": 7,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 1846.4523034526876,
+        "bonus": 92.32261517263419,
+        "profit": 62.78324478371928
+      },
+      {
+        "tick": 7,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 1777.1280087560233,
+        "bonus": 88.85640043780108,
+        "profit": 59.80282112382292
+      },
+      {
+        "tick": 7,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 1117.8900827284326,
+        "bonus": 55.8945041364218,
+        "profit": 31.002289519394253
+      },
+      {
+        "tick": 7,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 1009.7422822088662,
+        "bonus": 50.48711411044326,
+        "profit": 26.18653952162674
+      },
+      {
+        "tick": 8,
+        "group": 2,
+        "asset": "LINK",
+        "debtCovered": 178.12946085393762,
+        "bonus": 21.375535302472514,
+        "profit": 0.6911239037699488
+      },
+      {
+        "tick": 8,
+        "group": 1,
+        "asset": "WBTC",
+        "debtCovered": 273.67309711993556,
+        "bonus": 21.8938477695948,
+        "profit": 0.8604251013257453
+      },
+      {
+        "tick": 8,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 888.5640043780116,
+        "bonus": 44.42820021890054,
+        "profit": 20.777139598097506
+      },
+      {
+        "tick": 8,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 504.8711411044331,
+        "bonus": 25.243557055221743,
+        "profit": 3.3777674509759095
+      },
+      {
+        "tick": 11,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 435.09076046620265,
+        "bonus": 21.754538023310147,
+        "profit": 0.18838039107328086
+      },
+      {
+        "tick": 12,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 439.9995800414137,
+        "bonus": 21.99997900207069,
+        "profit": 0.41623911468479946
+      }
+    ]
+  },
+  "external": {
+    "summary": {
+      "mode": "external",
+      "network": "hardhat",
+      "params": {
+        "N": 60,
+        "DEPTH": 1,
+        "SEED": 42,
+        "TICKS": 15,
+        "SHOCK_PCT": 0.35,
+        "GAS_USD": 20,
+        "KAPPA": 0.5,
+        "S": 1,
+        "RECOVERY": 0.08,
+        "ACTIVE_RATIO": 0.3,
+        "MODES": [
+          "amm",
+          "external"
+        ]
+      },
+      "nBorrowers": 60,
+      "liquidationEvents": 7,
+      "stalled": 67,
+      "debtLiquidated": 113081.13631911465,
+      "indirectShare": 0,
+      "badDebt": 0,
+      "bonusPaid": 7591.9935340491775,
+      "minWBTC": 55166.45276969641,
+      "minLINK": 15,
+      "totalGasUsed": "41761972",
+      "txCount": 644,
+      "contracts": {
+        "lending": "0xcC4c41415fc68B2fBf70102742A83cDe435e0Ca7",
+        "oracle": "0xAdE429ba898c34722e722415D722A70a297cE3a2",
+        "usdc": "0x2625760C4A8e8101801D3a48eE64B2bEA42f1E96",
+        "pools": {
+          "WETH": "0x7B4f352Cd40114f12e82fC675b5BA8C7582FC513",
+          "WBTC": "0x359570B3a0437805D0a71457D61AD26a28cAC9A2",
+          "LINK": "0x162700d1613DfEC978032A909DE02643bC55df1A"
+        }
+      },
+      "L": 7591.9935340491775
+    },
+    "rows": [
+      {
+        "tick": 1,
+        "WETH": 1856.431216901773,
+        "WBTC": 55416.84004568918,
+        "LINK": 15,
+        "hfBelow1": 6,
+        "liqCum": 4,
+        "badDebt": 0
+      },
+      {
+        "tick": 2,
+        "WETH": 1863.927992921224,
+        "WBTC": 55784.04538304089,
+        "LINK": 15,
+        "hfBelow1": 6,
+        "liqCum": 4,
+        "badDebt": 0
+      },
+      {
+        "tick": 3,
+        "WETH": 1870.8241227577244,
+        "WBTC": 56121.82995575627,
+        "LINK": 15,
+        "hfBelow1": 6,
+        "liqCum": 4,
+        "badDebt": 0
+      },
+      {
+        "tick": 4,
+        "WETH": 1877.1677306844697,
+        "WBTC": 56432.550983090005,
+        "LINK": 15,
+        "hfBelow1": 6,
+        "liqCum": 4,
+        "badDebt": 0
+      },
+      {
+        "tick": 5,
+        "WETH": 1883.003085195031,
+        "WBTC": 56718.37682571588,
+        "LINK": 15,
+        "hfBelow1": 6,
+        "liqCum": 4,
+        "badDebt": 0
+      },
+      {
+        "tick": 6,
+        "WETH": 1888.3709079294497,
+        "WBTC": 55692.23575298003,
+        "LINK": 15,
+        "hfBelow1": 5,
+        "liqCum": 5,
+        "badDebt": 0
+      },
+      {
+        "tick": 7,
+        "WETH": 1893.3086578742925,
+        "WBTC": 56037.37617818219,
+        "LINK": 15,
+        "hfBelow1": 5,
+        "liqCum": 5,
+        "badDebt": 0
+      },
+      {
+        "tick": 8,
+        "WETH": 1848.8685889237186,
+        "WBTC": 56354.86370298893,
+        "LINK": 15,
+        "hfBelow1": 4,
+        "liqCum": 6,
+        "badDebt": 0
+      },
+      {
+        "tick": 9,
+        "WETH": 1856.9712873818785,
+        "WBTC": 56646.91390207028,
+        "LINK": 15,
+        "hfBelow1": 4,
+        "liqCum": 6,
+        "badDebt": 0
+      },
+      {
+        "tick": 10,
+        "WETH": 1864.424792625152,
+        "WBTC": 56915.56484426988,
+        "LINK": 15,
+        "hfBelow1": 4,
+        "liqCum": 6,
+        "badDebt": 0
+      },
+      {
+        "tick": 11,
+        "WETH": 1871.2811185775938,
+        "WBTC": 55166.45276969641,
+        "LINK": 15,
+        "hfBelow1": 3,
+        "liqCum": 7,
+        "badDebt": 0
+      },
+      {
+        "tick": 12,
+        "WETH": 1877.5881117376573,
+        "WBTC": 55553.71933466458,
+        "LINK": 15,
+        "hfBelow1": 3,
+        "liqCum": 7,
+        "badDebt": 0
+      },
+      {
+        "tick": 13,
+        "WETH": 1883.3897850871192,
+        "WBTC": 55909.95780172836,
+        "LINK": 15,
+        "hfBelow1": 3,
+        "liqCum": 7,
+        "badDebt": 0
+      },
+      {
+        "tick": 14,
+        "WETH": 1888.7266252218467,
+        "WBTC": 56237.654179508594,
+        "LINK": 15,
+        "hfBelow1": 3,
+        "liqCum": 7,
+        "badDebt": 0
+      },
+      {
+        "tick": 15,
+        "WETH": 1893.6358749113144,
+        "WBTC": 56539.09528777161,
+        "LINK": 15,
+        "hfBelow1": 3,
+        "liqCum": 7,
+        "badDebt": 0
+      }
+    ],
+    "events": [
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 23636.126016531,
+        "bonus": 1890.890081322479,
+        "profit": 1094.406996484755
+      },
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 19583.114422857143,
+        "bonus": 979.1557211428553,
+        "profit": 567.4637514043825
+      },
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 13335.1940571175,
+        "bonus": 1066.8155245693997,
+        "profit": 16.148390577365717
+      },
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 12077.0387994795,
+        "bonus": 603.8519399739744,
+        "profit": 9.870384816955266
+      },
+      {
+        "tick": 6,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 10805.705333556,
+        "bonus": 864.4564266844809,
+        "profit": 36.55564818966013
+      },
+      {
+        "tick": 8,
+        "group": 0,
+        "asset": "WETH",
+        "debtCovered": 16823.092493663,
+        "bonus": 841.1546246831494,
+        "profit": 14.348159988760017
+      },
+      {
+        "tick": 11,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 16820.8651959105,
+        "bonus": 1345.6692156728386,
+        "profit": 9.841323151686083
+      }
+    ]
+  }
+}

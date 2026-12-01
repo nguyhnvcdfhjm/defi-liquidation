@@ -1,0 +1,28 @@
+{
+  "name": "defi-liquidation-onchain",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js",
+    "demo": "hardhat run scripts/scenario.js",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "set-params:sepolia": "hardhat run scripts/set-params.js --network sepolia",
+    "dashboard": "node server.js",
+    "build:demo": "node scripts/build-demo.js",
+    "testnet:demo": "hardhat run scripts/testnet-demo.js --network sepolia",
+    "testnet:sweep": "hardhat run scripts/testnet-sweep.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.2",
+    "@nomicfoundation/hardhat-ethers": "^3.1.4",
+    "@nomicfoundation/hardhat-network-helpers": "^1.1.2",
+    "@openzeppelin/contracts": "^4.9.6",
+    "chai": "^4.5.0",
+    "dotenv": "^18.0.10",
+    "ethers": "^6.17.0",
+    "hardhat": "^2.22.17",
+    "solc": "^0.8.24"
+  }
+}

@@ -1,0 +1,1714 @@
+{
+  "amm": {
+    "summary": {
+      "mode": "amm",
+      "network": "sepolia",
+      "chainId": 11155111,
+      "explorer": "https://sepolia.etherscan.io",
+      "params": {
+        "N": 8,
+        "TICKS": 6,
+        "SEED": 42,
+        "DEPTH": 1,
+        "SHOCK_PCT": 0.35,
+        "GAS_USD": 20,
+        "KAPPA": 0.5,
+        "S": 1,
+        "RECOVERY": 0.08,
+        "ACTIVE_RATIO": 0.3,
+        "MODES": [
+          "amm",
+          "external"
+        ]
+      },
+      "nBorrowers": 8,
+      "liquidationEvents": 2,
+      "stalled": 0,
+      "debtLiquidated": 32709.900651509502,
+      "indirectShare": 0,
+      "badDebt": 0,
+      "bonusPaid": 2616.792052120758,
+      "minWBTC": 55957.515253999816,
+      "minLINK": 15,
+      "totalGasUsed": "17501420",
+      "txCount": 100,
+      "contracts": {
+        "lending": "0xDC2f8c0641782a35275D79B7bF4777D73d0ac8c0",
+        "oracle": "0x9f2D0F6016B95Aa9f98A51E4730704c1f1207163",
+        "usdc": "0xfB53AEe25113415f2deDBf88e1c1Afc47E080245",
+        "pools": {
+          "WETH": "0x09DA369c84A01E12a86db4E339Cd22e2e1862A7E",
+          "WBTC": "0x405cA9690F6Bf489183912c787d9d65Ab4b0D0BD",
+          "LINK": "0x36EB412fAdE80BA2d571D350259e49916170F293"
+        }
+      },
+      "L": 2616.792052120758
+    },
+    "rows": [
+      {
+        "tick": 1,
+        "WETH": 1951.0436355924473,
+        "WBTC": 58598.079791187454,
+        "LINK": 15,
+        "hfBelow1": 1,
+        "liqCum": 1,
+        "badDebt": 0
+      },
+      {
+        "tick": 2,
+        "WETH": 1950.9602699746376,
+        "WBTC": 55957.515253999816,
+        "LINK": 15,
+        "hfBelow1": 0,
+        "liqCum": 2,
+        "badDebt": 0
+      },
+      {
+        "tick": 3,
+        "WETH": 1950.8835636074734,
+        "WBTC": 56281.401294998475,
+        "LINK": 15,
+        "hfBelow1": 0,
+        "liqCum": 2,
+        "badDebt": 0
+      },
+      {
+        "tick": 4,
+        "WETH": 1950.8129845424878,
+        "WBTC": 56579.33735469844,
+        "LINK": 15,
+        "hfBelow1": 0,
+        "liqCum": 2,
+        "badDebt": 0
+      },
+      {
+        "tick": 5,
+        "WETH": 1950.7480433340766,
+        "WBTC": 56853.40257956698,
+        "LINK": 15,
+        "hfBelow1": 0,
+        "liqCum": 2,
+        "badDebt": 0
+      },
+      {
+        "tick": 6,
+        "WETH": 1950.6882896331006,
+        "WBTC": 57105.5095160343,
+        "LINK": 15,
+        "hfBelow1": 0,
+        "liqCum": 2,
+        "badDebt": 0
+      }
+    ],
+    "events": [
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 10805.705333556,
+        "bonus": 864.4564266844809,
+        "profit": 660.9471203547164,
+        "hash": "0x78f980a127f1cb172d622d3f534831eb3e947ef810e484abc66b49de7dc9b51b",
+        "url": "https://sepolia.etherscan.io/tx/0x78f980a127f1cb172d622d3f534831eb3e947ef810e484abc66b49de7dc9b51b"
+      },
+      {
+        "tick": 2,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 21904.1953179535,
+        "bonus": 1752.335625436277,
+        "profit": 1052.0977319052945,
+        "hash": "0x3a041d49f3a63b1410b4c78e17111dbc7a6807b863400231605e26428e9216bf",
+        "url": "https://sepolia.etherscan.io/tx/0x3a041d49f3a63b1410b4c78e17111dbc7a6807b863400231605e26428e9216bf"
+      }
+    ],
+    "txs": [
+      {
+        "id": "setparams",
+        "label": "Leader đặt κ=0.5, s=1 (setParams)",
+        "hash": "0x7a80fd422f284ef003f3915ef71b969ac3a9a1cd231fa945e4eeaa86e2b01772",
+        "url": "https://sepolia.etherscan.io/tx/0x7a80fd422f284ef003f3915ef71b969ac3a9a1cd231fa945e4eeaa86e2b01772",
+        "gas": "23513"
+      },
+      {
+        "id": "fund:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE",
+        "label": "cấp ETH cho 0xf2D7…79fE",
+        "hash": "0x83a699949a2395e04b7e18f5f07255354df095a1478fe0cdc2e07e2427b92f36",
+        "url": "https://sepolia.etherscan.io/tx/0x83a699949a2395e04b7e18f5f07255354df095a1478fe0cdc2e07e2427b92f36",
+        "gas": "204600"
+      },
+      {
+        "id": "fund:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E",
+        "label": "cấp ETH cho 0xF467…6F9E",
+        "hash": "0x79e3881b9c460deefd83389fb185c22a66b85057e5bfc85112b7e5d79ec7f900",
+        "url": "https://sepolia.etherscan.io/tx/0x79e3881b9c460deefd83389fb185c22a66b85057e5bfc85112b7e5d79ec7f900",
+        "gas": "204600"
+      },
+      {
+        "id": "fund:0xd11C41d041054762475aBf51b3E00150ED07b3ae",
+        "label": "cấp ETH cho 0xd11C…b3ae",
+        "hash": "0xd47242e8fa461bda7f3171c45517b68c331c0d4e9e293a60865575d16eee33b4",
+        "url": "https://sepolia.etherscan.io/tx/0xd47242e8fa461bda7f3171c45517b68c331c0d4e9e293a60865575d16eee33b4",
+        "gas": "204600"
+      },
+      {
+        "id": "fund:0xAD12734531A13a7Bd9EF21C813096b7e797296D3",
+        "label": "cấp ETH cho 0xAD12…96D3",
+        "hash": "0x92afdddae4be9324e57dd314af07ebe21c4b0c559ec0f63b6c02954d38583f4d",
+        "url": "https://sepolia.etherscan.io/tx/0x92afdddae4be9324e57dd314af07ebe21c4b0c559ec0f63b6c02954d38583f4d",
+        "gas": "204600"
+      },
+      {
+        "id": "fund:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9",
+        "label": "cấp ETH cho 0x1178…75C9",
+        "hash": "0xbff76d80e5e2a1f8974f04c8c8e04d247f471bdcc50a6e2307f5c9928350e875",
+        "url": "https://sepolia.etherscan.io/tx/0xbff76d80e5e2a1f8974f04c8c8e04d247f471bdcc50a6e2307f5c9928350e875",
+        "gas": "204600"
+      },
+      {
+        "id": "fund:0x1D56823D1427e334Ed020798F011E97129e230EC",
+        "label": "cấp ETH cho 0x1D56…30EC",
+        "hash": "0x3556d6b92e31e68fdc4d3e7096949390df63e0ab802f8a5d68466ab24f474fab",
+        "url": "https://sepolia.etherscan.io/tx/0x3556d6b92e31e68fdc4d3e7096949390df63e0ab802f8a5d68466ab24f474fab",
+        "gas": "204600"
+      },
+      {
+        "id": "fund:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4",
+        "label": "cấp ETH cho 0x7866…aEB4",
+        "hash": "0xe06b0420978f73c82387526219a8ea6d729ac1a865d9bb86da3c98de5afd208b",
+        "url": "https://sepolia.etherscan.io/tx/0xe06b0420978f73c82387526219a8ea6d729ac1a865d9bb86da3c98de5afd208b",
+        "gas": "204600"
+      },
+      {
+        "id": "fund:0xfEb06235854E79837C8761E81F9eb7cf33024591",
+        "label": "cấp ETH cho 0xfEb0…4591",
+        "hash": "0xe87c5481567f3c5358a4a37a59ea2df2396a80bd5fb94118f579724a5692de6b",
+        "url": "https://sepolia.etherscan.io/tx/0xe87c5481567f3c5358a4a37a59ea2df2396a80bd5fb94118f579724a5692de6b",
+        "gas": "204600"
+      },
+      {
+        "id": "fund:0xee34A9174948b5CDABE090467BAB3446424ABa62",
+        "label": "cấp ETH cho 0xee34…Ba62",
+        "hash": "0xd5c2fe7751157e0111f2c344fee8513f86b5173083425bbb363509d4c903c60c",
+        "url": "https://sepolia.etherscan.io/tx/0xd5c2fe7751157e0111f2c344fee8513f86b5173083425bbb363509d4c903c60c",
+        "gas": "204600"
+      },
+      {
+        "id": "fund:0x13dfd63ec2c8064967f4B178032Ce3F126e195Db",
+        "label": "cấp ETH cho 0x13df…95Db",
+        "hash": "0x0731be7c1d4cdfcdea36bc252954874319acb109feb98978c0111c96f9f08ff1",
+        "url": "https://sepolia.etherscan.io/tx/0x0731be7c1d4cdfcdea36bc252954874319acb109feb98978c0111c96f9f08ff1",
+        "gas": "204600"
+      },
+      {
+        "id": "mint:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE:WETH",
+        "label": "mint WETH cho 0xf2D7…79fE",
+        "hash": "0xcc2eb0212a6ed68ced50f9c0c6dad17527c8656d03065123e517d90e7e27820b",
+        "url": "https://sepolia.etherscan.io/tx/0xcc2eb0212a6ed68ced50f9c0c6dad17527c8656d03065123e517d90e7e27820b",
+        "gas": "142610"
+      },
+      {
+        "id": "appr:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE:WETH",
+        "label": "approve WETH",
+        "hash": "0xe0d376bdf2eccbecd0394dfe3ebc6dde5b4b188fded40cb0a7420a786f3c0926",
+        "url": "https://sepolia.etherscan.io/tx/0xe0d376bdf2eccbecd0394dfe3ebc6dde5b4b188fded40cb0a7420a786f3c0926",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE:WETH",
+        "label": "deposit WETH",
+        "hash": "0x68648160061967b6c3f0fe815897f896cd631a8d9874f879fa840bbe2265b6d3",
+        "url": "https://sepolia.etherscan.io/tx/0x68648160061967b6c3f0fe815897f896cd631a8d9874f879fa840bbe2265b6d3",
+        "gas": "584556"
+      },
+      {
+        "id": "mint:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE:WBTC",
+        "label": "mint WBTC cho 0xf2D7…79fE",
+        "hash": "0x6dbee125450dba6412226206b417968d39b7babd7be357766da53239d7d07895",
+        "url": "https://sepolia.etherscan.io/tx/0x6dbee125450dba6412226206b417968d39b7babd7be357766da53239d7d07895",
+        "gas": "142610"
+      },
+      {
+        "id": "appr:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE:WBTC",
+        "label": "approve WBTC",
+        "hash": "0x3cf0cebac4a69bccb7c8c690caf7eb3420f61f685b8fa3d5dea0ab5795f88c4c",
+        "url": "https://sepolia.etherscan.io/tx/0x3cf0cebac4a69bccb7c8c690caf7eb3420f61f685b8fa3d5dea0ab5795f88c4c",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE:WBTC",
+        "label": "deposit WBTC",
+        "hash": "0x6ca37a21d5a0ae3a7618c7691d714fc7c2b5c0671fc12cffec4f31361fc7be86",
+        "url": "https://sepolia.etherscan.io/tx/0x6ca37a21d5a0ae3a7618c7691d714fc7c2b5c0671fc12cffec4f31361fc7be86",
+        "gas": "256038"
+      },
+      {
+        "id": "borrow:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE",
+        "label": "vay 32,574 USDC (0xf2D7…79fE)",
+        "hash": "0xa5e98183b633d09b8d293bad4ec91c5d1c3cf3eb6607a44821790bd6038ad264",
+        "url": "https://sepolia.etherscan.io/tx/0xa5e98183b633d09b8d293bad4ec91c5d1c3cf3eb6607a44821790bd6038ad264",
+        "gas": "308986"
+      },
+      {
+        "id": "mint:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E:WETH",
+        "label": "mint WETH cho 0xF467…6F9E",
+        "hash": "0x4b17b4329fb47bd835305a058860899032d172a9701d4bb91af0c477d05f3fab",
+        "url": "https://sepolia.etherscan.io/tx/0x4b17b4329fb47bd835305a058860899032d172a9701d4bb91af0c477d05f3fab",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E:WETH",
+        "label": "approve WETH",
+        "hash": "0x2a226f03d5230005699126be9924417790641d5bfcbe49949e103dd3a2b273d7",
+        "url": "https://sepolia.etherscan.io/tx/0x2a226f03d5230005699126be9924417790641d5bfcbe49949e103dd3a2b273d7",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E:WETH",
+        "label": "deposit WETH",
+        "hash": "0x03ee69bfb1d4cb2fe61890951fb7d91ce37f352051f382e7f985e6ce2286b736",
+        "url": "https://sepolia.etherscan.io/tx/0x03ee69bfb1d4cb2fe61890951fb7d91ce37f352051f382e7f985e6ce2286b736",
+        "gas": "388716"
+      },
+      {
+        "id": "mint:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E:WBTC",
+        "label": "mint WBTC cho 0xF467…6F9E",
+        "hash": "0xde95bbf2c01839fc75fd5b8e26e7f432ba0f2a470d401febde63d9d9225a6e53",
+        "url": "https://sepolia.etherscan.io/tx/0xde95bbf2c01839fc75fd5b8e26e7f432ba0f2a470d401febde63d9d9225a6e53",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E:WBTC",
+        "label": "approve WBTC",
+        "hash": "0xaeaf90eaf5d22ec3de58f4747cd808dc6818c47aade8e345ad337fbb1f5e6ba3",
+        "url": "https://sepolia.etherscan.io/tx/0xaeaf90eaf5d22ec3de58f4747cd808dc6818c47aade8e345ad337fbb1f5e6ba3",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E:WBTC",
+        "label": "deposit WBTC",
+        "hash": "0xb4ed4799cd1ce3008a607e82a60231a12b993ec7a561e47fa4127328fe5495bf",
+        "url": "https://sepolia.etherscan.io/tx/0xb4ed4799cd1ce3008a607e82a60231a12b993ec7a561e47fa4127328fe5495bf",
+        "gas": "158118"
+      },
+      {
+        "id": "borrow:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E",
+        "label": "vay 21,611 USDC (0xF467…6F9E)",
+        "hash": "0x56dcdce15e8a985fcc8ea41559679c6c848a455a4f861795960de91a048da49a",
+        "url": "https://sepolia.etherscan.io/tx/0x56dcdce15e8a985fcc8ea41559679c6c848a455a4f861795960de91a048da49a",
+        "gas": "308986"
+      },
+      {
+        "id": "mint:0xd11C41d041054762475aBf51b3E00150ED07b3ae:WETH",
+        "label": "mint WETH cho 0xd11C…b3ae",
+        "hash": "0x433cdecdc01044f8d22910a572bc50b49603012be09b3f8701d59c09ba4325fb",
+        "url": "https://sepolia.etherscan.io/tx/0x433cdecdc01044f8d22910a572bc50b49603012be09b3f8701d59c09ba4325fb",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0xd11C41d041054762475aBf51b3E00150ED07b3ae:WETH",
+        "label": "approve WETH",
+        "hash": "0xa217ac4d431a24619520879f3d1128aa1afec5f88c1e0ddf1abaae6e224ce72f",
+        "url": "https://sepolia.etherscan.io/tx/0xa217ac4d431a24619520879f3d1128aa1afec5f88c1e0ddf1abaae6e224ce72f",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xd11C41d041054762475aBf51b3E00150ED07b3ae:WETH",
+        "label": "deposit WETH",
+        "hash": "0xef98d4f2e0a95fae18e3698dfe4c1ae3d586a46e52c02e73961b7ba98c874d3a",
+        "url": "https://sepolia.etherscan.io/tx/0xef98d4f2e0a95fae18e3698dfe4c1ae3d586a46e52c02e73961b7ba98c874d3a",
+        "gas": "388716"
+      },
+      {
+        "id": "mint:0xd11C41d041054762475aBf51b3E00150ED07b3ae:WBTC",
+        "label": "mint WBTC cho 0xd11C…b3ae",
+        "hash": "0x1a615119f0fe837981ec2360be1bea5588fec29fa05ad69d0171c426e9c54046",
+        "url": "https://sepolia.etherscan.io/tx/0x1a615119f0fe837981ec2360be1bea5588fec29fa05ad69d0171c426e9c54046",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0xd11C41d041054762475aBf51b3E00150ED07b3ae:WBTC",
+        "label": "approve WBTC",
+        "hash": "0x364b0cde241e232079a6e9e3d1fa5e6fd7408f031ac3273a912df360eddf89ad",
+        "url": "https://sepolia.etherscan.io/tx/0x364b0cde241e232079a6e9e3d1fa5e6fd7408f031ac3273a912df360eddf89ad",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xd11C41d041054762475aBf51b3E00150ED07b3ae:WBTC",
+        "label": "deposit WBTC",
+        "hash": "0xdde4547a415056dee98968bfb7d0752003ccc970b24602cb4fe8c5ca9f0b28e0",
+        "url": "https://sepolia.etherscan.io/tx/0xdde4547a415056dee98968bfb7d0752003ccc970b24602cb4fe8c5ca9f0b28e0",
+        "gas": "158118"
+      },
+      {
+        "id": "borrow:0xd11C41d041054762475aBf51b3E00150ED07b3ae",
+        "label": "vay 43,808 USDC (0xd11C…b3ae)",
+        "hash": "0xb8ba7d0c5617cc5383550a275af8d05934c00904639924aa9f2125d901f13244",
+        "url": "https://sepolia.etherscan.io/tx/0xb8ba7d0c5617cc5383550a275af8d05934c00904639924aa9f2125d901f13244",
+        "gas": "308986"
+      },
+      {
+        "id": "mint:0xAD12734531A13a7Bd9EF21C813096b7e797296D3:WBTC",
+        "label": "mint WBTC cho 0xAD12…96D3",
+        "hash": "0x2cde314760eb30b506877b6dee75f7ec4d20f632e0cda95db939ed97bdb900a5",
+        "url": "https://sepolia.etherscan.io/tx/0x2cde314760eb30b506877b6dee75f7ec4d20f632e0cda95db939ed97bdb900a5",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0xAD12734531A13a7Bd9EF21C813096b7e797296D3:WBTC",
+        "label": "approve WBTC",
+        "hash": "0x7da6df588384ac8029690feb56bc9b010dd331ef0e37ea0b378319cd0ee993c5",
+        "url": "https://sepolia.etherscan.io/tx/0x7da6df588384ac8029690feb56bc9b010dd331ef0e37ea0b378319cd0ee993c5",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xAD12734531A13a7Bd9EF21C813096b7e797296D3:WBTC",
+        "label": "deposit WBTC",
+        "hash": "0x0551cc7a10a659335983ac1b16cc90897df3785c826c04b603938d198b1dbfd8",
+        "url": "https://sepolia.etherscan.io/tx/0x0551cc7a10a659335983ac1b16cc90897df3785c826c04b603938d198b1dbfd8",
+        "gas": "388728"
+      },
+      {
+        "id": "mint:0xAD12734531A13a7Bd9EF21C813096b7e797296D3:LINK",
+        "label": "mint LINK cho 0xAD12…96D3",
+        "hash": "0xf0de1e75eb9fff7bd0c4c5f24a4a432b0b78e7479673bb2b4da8f2ba9ffcaedf",
+        "url": "https://sepolia.etherscan.io/tx/0xf0de1e75eb9fff7bd0c4c5f24a4a432b0b78e7479673bb2b4da8f2ba9ffcaedf",
+        "gas": "142634"
+      },
+      {
+        "id": "appr:0xAD12734531A13a7Bd9EF21C813096b7e797296D3:LINK",
+        "label": "approve LINK",
+        "hash": "0xd6d78652ff9fd69ee97aed1343c100b1f1208354677a64d49b93275c1442fa0d",
+        "url": "https://sepolia.etherscan.io/tx/0xd6d78652ff9fd69ee97aed1343c100b1f1208354677a64d49b93275c1442fa0d",
+        "gas": "128227"
+      },
+      {
+        "id": "dep:0xAD12734531A13a7Bd9EF21C813096b7e797296D3:LINK",
+        "label": "deposit LINK",
+        "hash": "0xf062709cd2a9e5f658fd02981c5ca34674d8f8bdb24863d39a242f0ef0da2f52",
+        "url": "https://sepolia.etherscan.io/tx/0xf062709cd2a9e5f658fd02981c5ca34674d8f8bdb24863d39a242f0ef0da2f52",
+        "gas": "256050"
+      },
+      {
+        "id": "borrow:0xAD12734531A13a7Bd9EF21C813096b7e797296D3",
+        "label": "vay 35,632 USDC (0xAD12…96D3)",
+        "hash": "0x04a6c95ae38575f84b0273f47f13187585ea4d40ff630c0f03eff46fb94e4141",
+        "url": "https://sepolia.etherscan.io/tx/0x04a6c95ae38575f84b0273f47f13187585ea4d40ff630c0f03eff46fb94e4141",
+        "gas": "308986"
+      },
+      {
+        "id": "mint:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9:WBTC",
+        "label": "mint WBTC cho 0x1178…75C9",
+        "hash": "0x3a653380f62534b792526375a3caa6a7f241f0c1a95437092675d75e93fff9f5",
+        "url": "https://sepolia.etherscan.io/tx/0x3a653380f62534b792526375a3caa6a7f241f0c1a95437092675d75e93fff9f5",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9:WBTC",
+        "label": "approve WBTC",
+        "hash": "0x399d3ac643260f6bbeaaae52ec50e023bc425bf4ada539c3ed037160c87b1ad8",
+        "url": "https://sepolia.etherscan.io/tx/0x399d3ac643260f6bbeaaae52ec50e023bc425bf4ada539c3ed037160c87b1ad8",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9:WBTC",
+        "label": "deposit WBTC",
+        "hash": "0xf3a955d8c606314ed9c0048d800122c7fc0a397e016eebba75cf3e42e0127f1f",
+        "url": "https://sepolia.etherscan.io/tx/0xf3a955d8c606314ed9c0048d800122c7fc0a397e016eebba75cf3e42e0127f1f",
+        "gas": "388728"
+      },
+      {
+        "id": "mint:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9:LINK",
+        "label": "mint LINK cho 0x1178…75C9",
+        "hash": "0x21db329ab5a8ec44961d7074895f94296201403ed89c1383a88531822a776fab",
+        "url": "https://sepolia.etherscan.io/tx/0x21db329ab5a8ec44961d7074895f94296201403ed89c1383a88531822a776fab",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9:LINK",
+        "label": "approve LINK",
+        "hash": "0x02b1780cfe6423a240c388862ce6334dd861af7e76d19d63be1856462097e8a0",
+        "url": "https://sepolia.etherscan.io/tx/0x02b1780cfe6423a240c388862ce6334dd861af7e76d19d63be1856462097e8a0",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9:LINK",
+        "label": "deposit LINK",
+        "hash": "0xf95d090d064d638de3e12a0738f3bf78f403d94c2a2a144e119b0229fbbe0d02",
+        "url": "https://sepolia.etherscan.io/tx/0xf95d090d064d638de3e12a0738f3bf78f403d94c2a2a144e119b0229fbbe0d02",
+        "gas": "158118"
+      },
+      {
+        "id": "borrow:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9",
+        "label": "vay 35,343 USDC (0x1178…75C9)",
+        "hash": "0xe2447dbb64def0dc077d9faecdb21aca4d58176bda64cae1f9bf473349c18637",
+        "url": "https://sepolia.etherscan.io/tx/0xe2447dbb64def0dc077d9faecdb21aca4d58176bda64cae1f9bf473349c18637",
+        "gas": "308986"
+      },
+      {
+        "id": "mint:0x1D56823D1427e334Ed020798F011E97129e230EC:WBTC",
+        "label": "mint WBTC cho 0x1D56…30EC",
+        "hash": "0xe39e5f300c756c4681ce028fd83c68dee2906e435cf92540b0b19d20f4c12aca",
+        "url": "https://sepolia.etherscan.io/tx/0xe39e5f300c756c4681ce028fd83c68dee2906e435cf92540b0b19d20f4c12aca",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0x1D56823D1427e334Ed020798F011E97129e230EC:WBTC",
+        "label": "approve WBTC",
+        "hash": "0xd3e6e9d8c6f18ac288d0511ce86a998e00776a40edad330a5fa9ed7dc2c84415",
+        "url": "https://sepolia.etherscan.io/tx/0xd3e6e9d8c6f18ac288d0511ce86a998e00776a40edad330a5fa9ed7dc2c84415",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0x1D56823D1427e334Ed020798F011E97129e230EC:WBTC",
+        "label": "deposit WBTC",
+        "hash": "0x6df32fc8ce8f0a9af5916ebc06ec75a5e00e6897fea328a9cbccd17e1e53aedd",
+        "url": "https://sepolia.etherscan.io/tx/0x6df32fc8ce8f0a9af5916ebc06ec75a5e00e6897fea328a9cbccd17e1e53aedd",
+        "gas": "388728"
+      },
+      {
+        "id": "mint:0x1D56823D1427e334Ed020798F011E97129e230EC:LINK",
+        "label": "mint LINK cho 0x1D56…30EC",
+        "hash": "0x7f61607b2bcf830330fe66df53e61e55eaa45e35b658ffd02dd62a25e6aab40c",
+        "url": "https://sepolia.etherscan.io/tx/0x7f61607b2bcf830330fe66df53e61e55eaa45e35b658ffd02dd62a25e6aab40c",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0x1D56823D1427e334Ed020798F011E97129e230EC:LINK",
+        "label": "approve LINK",
+        "hash": "0x95204b055273bc152883170764a05225e0f46f29ac96ecfad036844f0b129134",
+        "url": "https://sepolia.etherscan.io/tx/0x95204b055273bc152883170764a05225e0f46f29ac96ecfad036844f0b129134",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0x1D56823D1427e334Ed020798F011E97129e230EC:LINK",
+        "label": "deposit LINK",
+        "hash": "0x764cdae19342403ec0acd663b598f2944561527790a58a0b910ad4e7fe8e2e11",
+        "url": "https://sepolia.etherscan.io/tx/0x764cdae19342403ec0acd663b598f2944561527790a58a0b910ad4e7fe8e2e11",
+        "gas": "158118"
+      },
+      {
+        "id": "borrow:0x1D56823D1427e334Ed020798F011E97129e230EC",
+        "label": "vay 35,845 USDC (0x1D56…30EC)",
+        "hash": "0xcc95433e1a9828cae73347bde051278272f7563d63b244853ef2649dbad30ae8",
+        "url": "https://sepolia.etherscan.io/tx/0xcc95433e1a9828cae73347bde051278272f7563d63b244853ef2649dbad30ae8",
+        "gas": "308986"
+      },
+      {
+        "id": "umint:0x1D56823D1427e334Ed020798F011E97129e230EC",
+        "label": "mint USDC trả nợ cho 0x1D56…30EC",
+        "hash": "0x97baa2a9485cd1a5b03de94f6f1cd3f8d8c69c32e91949f36eb9a33ea812ef4f",
+        "url": "https://sepolia.etherscan.io/tx/0x97baa2a9485cd1a5b03de94f6f1cd3f8d8c69c32e91949f36eb9a33ea812ef4f",
+        "gas": "44726"
+      },
+      {
+        "id": "uappr:0x1D56823D1427e334Ed020798F011E97129e230EC",
+        "label": "approve USDC",
+        "hash": "0x87c1a3a5c8a02ccbfdec9545d43d578e2527452fa8b4c0bc430c20f487351490",
+        "url": "https://sepolia.etherscan.io/tx/0x87c1a3a5c8a02ccbfdec9545d43d578e2527452fa8b4c0bc430c20f487351490",
+        "gas": "128515"
+      },
+      {
+        "id": "mint:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4:LINK",
+        "label": "mint LINK cho 0x7866…aEB4",
+        "hash": "0x3a931fef45a617822919a50011c5f66e2aa44901197012c9dee349401f11876a",
+        "url": "https://sepolia.etherscan.io/tx/0x3a931fef45a617822919a50011c5f66e2aa44901197012c9dee349401f11876a",
+        "gas": "142634"
+      },
+      {
+        "id": "appr:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4:LINK",
+        "label": "approve LINK",
+        "hash": "0xc53761d8d67526a906d22e4bfbd4c6c312a33b8af6b450c3ac2d5ec8dc17685d",
+        "url": "https://sepolia.etherscan.io/tx/0xc53761d8d67526a906d22e4bfbd4c6c312a33b8af6b450c3ac2d5ec8dc17685d",
+        "gas": "128227"
+      },
+      {
+        "id": "dep:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4:LINK",
+        "label": "deposit LINK",
+        "hash": "0xb03975126dbe7d3216f18a375a036784d0554b7bb67cc8d21efb378f2169e750",
+        "url": "https://sepolia.etherscan.io/tx/0xb03975126dbe7d3216f18a375a036784d0554b7bb67cc8d21efb378f2169e750",
+        "gas": "388740"
+      },
+      {
+        "id": "borrow:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4",
+        "label": "vay 20,937 USDC (0x7866…aEB4)",
+        "hash": "0x6cca0ffed650bdce52c5de2e1eb895242fd82184a680b70c6e7d1893c173ca78",
+        "url": "https://sepolia.etherscan.io/tx/0x6cca0ffed650bdce52c5de2e1eb895242fd82184a680b70c6e7d1893c173ca78",
+        "gas": "294974"
+      },
+      {
+        "id": "umint:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4",
+        "label": "mint USDC trả nợ cho 0x7866…aEB4",
+        "hash": "0x16662ba5cb901c69a99511280ec934dddc4940cbb09884785f6bc4c9967a7183",
+        "url": "https://sepolia.etherscan.io/tx/0x16662ba5cb901c69a99511280ec934dddc4940cbb09884785f6bc4c9967a7183",
+        "gas": "44726"
+      },
+      {
+        "id": "uappr:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4",
+        "label": "approve USDC",
+        "hash": "0x62a5de40fd4f00b751c8e2e84f33662aac0c6c1cd3450cf512de462e5ab3f4ff",
+        "url": "https://sepolia.etherscan.io/tx/0x62a5de40fd4f00b751c8e2e84f33662aac0c6c1cd3450cf512de462e5ab3f4ff",
+        "gas": "128515"
+      },
+      {
+        "id": "mint:0xfEb06235854E79837C8761E81F9eb7cf33024591:LINK",
+        "label": "mint LINK cho 0xfEb0…4591",
+        "hash": "0xc2994e3b2f3edb6579c5a834a967a1b90095a8bce81f8549e9fa8e6543f907fe",
+        "url": "https://sepolia.etherscan.io/tx/0xc2994e3b2f3edb6579c5a834a967a1b90095a8bce81f8549e9fa8e6543f907fe",
+        "gas": "142634"
+      },
+      {
+        "id": "appr:0xfEb06235854E79837C8761E81F9eb7cf33024591:LINK",
+        "label": "approve LINK",
+        "hash": "0x5d11b26222f45d1e072fc951da268f1506dc6822f3520a72514c647c430a67f1",
+        "url": "https://sepolia.etherscan.io/tx/0x5d11b26222f45d1e072fc951da268f1506dc6822f3520a72514c647c430a67f1",
+        "gas": "128227"
+      },
+      {
+        "id": "dep:0xfEb06235854E79837C8761E81F9eb7cf33024591:LINK",
+        "label": "deposit LINK",
+        "hash": "0x3238f1dc6514ec7a76169e3b38293fc33b2d74658204374098310469e59b3698",
+        "url": "https://sepolia.etherscan.io/tx/0x3238f1dc6514ec7a76169e3b38293fc33b2d74658204374098310469e59b3698",
+        "gas": "388740"
+      },
+      {
+        "id": "borrow:0xfEb06235854E79837C8761E81F9eb7cf33024591",
+        "label": "vay 32,843 USDC (0xfEb0…4591)",
+        "hash": "0x2efdd7b4e4780b570b2a7c4701a8970116dd9a863e62d67340e94cfce5de9d5a",
+        "url": "https://sepolia.etherscan.io/tx/0x2efdd7b4e4780b570b2a7c4701a8970116dd9a863e62d67340e94cfce5de9d5a",
+        "gas": "294974"
+      },
+      {
+        "id": "umint:0xfEb06235854E79837C8761E81F9eb7cf33024591",
+        "label": "mint USDC trả nợ cho 0xfEb0…4591",
+        "hash": "0x8cccfc81d501ef60b867391ea92a95355cae6c4c779e0cbcfa64d45504fd8ef4",
+        "url": "https://sepolia.etherscan.io/tx/0x8cccfc81d501ef60b867391ea92a95355cae6c4c779e0cbcfa64d45504fd8ef4",
+        "gas": "44726"
+      },
+      {
+        "id": "uappr:0xfEb06235854E79837C8761E81F9eb7cf33024591",
+        "label": "approve USDC",
+        "hash": "0x4f96a079ca7aaa6e0f7f5a6bab580710a5256ad7e21139633401e52c41493c70",
+        "url": "https://sepolia.etherscan.io/tx/0x4f96a079ca7aaa6e0f7f5a6bab580710a5256ad7e21139633401e52c41493c70",
+        "gas": "128515"
+      },
+      {
+        "id": "liq:umint",
+        "label": "mint USDC cho thanh lý viên",
+        "hash": "0x1c6bd2c785321c8b9cd0a0c0d54c886b83c710b893fe017079d8a01b4499d53f",
+        "url": "https://sepolia.etherscan.io/tx/0x1c6bd2c785321c8b9cd0a0c0d54c886b83c710b893fe017079d8a01b4499d53f",
+        "gas": "142634"
+      },
+      {
+        "id": "liq:uappr",
+        "label": "approve USDC (thanh lý viên)",
+        "hash": "0x83d5661ca30de55ec16dcbe4c61e41ba29f0f7502062c07868425044da81600d",
+        "url": "https://sepolia.etherscan.io/tx/0x83d5661ca30de55ec16dcbe4c61e41ba29f0f7502062c07868425044da81600d",
+        "gas": "128515"
+      },
+      {
+        "id": "arb:umint",
+        "label": "mint USDC cho arbitrageur",
+        "hash": "0x0f259d194530a4f6e8570a4412fc9c7799c65ea9bdff33ae845abfb61d9587ac",
+        "url": "https://sepolia.etherscan.io/tx/0x0f259d194530a4f6e8570a4412fc9c7799c65ea9bdff33ae845abfb61d9587ac",
+        "gas": "142634"
+      },
+      {
+        "id": "liq:appr:WETH",
+        "label": "approve WETH → bể (thanh lý viên)",
+        "hash": "0xf4ba0965b2263272693dacb9c0c2a187b944239919655b73de026f2322a5250e",
+        "url": "https://sepolia.etherscan.io/tx/0xf4ba0965b2263272693dacb9c0c2a187b944239919655b73de026f2322a5250e",
+        "gas": "128515"
+      },
+      {
+        "id": "arb:tmint:WETH",
+        "label": "mint WETH cho arbitrageur",
+        "hash": "0xaa1601fd44dc1ae1e0ad9a201cb95c936b152e9d5dbffcb15fa95b076c88e614",
+        "url": "https://sepolia.etherscan.io/tx/0xaa1601fd44dc1ae1e0ad9a201cb95c936b152e9d5dbffcb15fa95b076c88e614",
+        "gas": "142634"
+      },
+      {
+        "id": "arb:tappr:WETH",
+        "label": "approve WETH → bể (arbitrageur)",
+        "hash": "0xbae1163755362a9de8b72d6c26e6d51a8fcdc833eb34e39f9b658d244aab7f0e",
+        "url": "https://sepolia.etherscan.io/tx/0xbae1163755362a9de8b72d6c26e6d51a8fcdc833eb34e39f9b658d244aab7f0e",
+        "gas": "128515"
+      },
+      {
+        "id": "arb:uappr:WETH",
+        "label": "approve USDC → bể WETH (arbitrageur)",
+        "hash": "0xd3308f89909714211dacca71ea40e16f18f96b1206c5bad683ab956013027c4d",
+        "url": "https://sepolia.etherscan.io/tx/0xd3308f89909714211dacca71ea40e16f18f96b1206c5bad683ab956013027c4d",
+        "gas": "128515"
+      },
+      {
+        "id": "liq:appr:WBTC",
+        "label": "approve WBTC → bể (thanh lý viên)",
+        "hash": "0x6fe12b20e452f40952389898a27d4042af4884817e3ff6c4293eb40defbb0185",
+        "url": "https://sepolia.etherscan.io/tx/0x6fe12b20e452f40952389898a27d4042af4884817e3ff6c4293eb40defbb0185",
+        "gas": "128515"
+      },
+      {
+        "id": "arb:tmint:WBTC",
+        "label": "mint WBTC cho arbitrageur",
+        "hash": "0xa9c7478e20cfb9ba61e589fea1e114a5593f54bf8372d796f45413df6b1933e3",
+        "url": "https://sepolia.etherscan.io/tx/0xa9c7478e20cfb9ba61e589fea1e114a5593f54bf8372d796f45413df6b1933e3",
+        "gas": "142622"
+      },
+      {
+        "id": "arb:tappr:WBTC",
+        "label": "approve WBTC → bể (arbitrageur)",
+        "hash": "0x75c5d15b91042400f5d4c9f30de949b223da39d26337be7dcf6b85ee82fe57da",
+        "url": "https://sepolia.etherscan.io/tx/0x75c5d15b91042400f5d4c9f30de949b223da39d26337be7dcf6b85ee82fe57da",
+        "gas": "128515"
+      },
+      {
+        "id": "arb:uappr:WBTC",
+        "label": "approve USDC → bể WBTC (arbitrageur)",
+        "hash": "0x026bc4be460c95c601c69e5c9b63a7e3f063ec0a919fc750ebf2632d854f7420",
+        "url": "https://sepolia.etherscan.io/tx/0x026bc4be460c95c601c69e5c9b63a7e3f063ec0a919fc750ebf2632d854f7420",
+        "gas": "128515"
+      },
+      {
+        "id": "liq:appr:LINK",
+        "label": "approve LINK → bể (thanh lý viên)",
+        "hash": "0x6c2725139f5df48a7405008db9af623a0724b881685a55ae6209f57ab60a8f75",
+        "url": "https://sepolia.etherscan.io/tx/0x6c2725139f5df48a7405008db9af623a0724b881685a55ae6209f57ab60a8f75",
+        "gas": "128515"
+      },
+      {
+        "id": "arb:tmint:LINK",
+        "label": "mint LINK cho arbitrageur",
+        "hash": "0x99d0125a91ca7462ca943522766ede90e599c8a47bd93d480f555d08d94134a1",
+        "url": "https://sepolia.etherscan.io/tx/0x99d0125a91ca7462ca943522766ede90e599c8a47bd93d480f555d08d94134a1",
+        "gas": "142634"
+      },
+      {
+        "id": "arb:tappr:LINK",
+        "label": "approve LINK → bể (arbitrageur)",
+        "hash": "0x5a028b4dd9cfa0159c983ee490db8e590208f1146391db9fd4f18aa80ac44217",
+        "url": "https://sepolia.etherscan.io/tx/0x5a028b4dd9cfa0159c983ee490db8e590208f1146391db9fd4f18aa80ac44217",
+        "gas": "128515"
+      },
+      {
+        "id": "arb:uappr:LINK",
+        "label": "approve USDC → bể LINK (arbitrageur)",
+        "hash": "0x290d0b2a92db21e9e34545b99fb18514fa93789b8552ca997bb44f256473f5d5",
+        "url": "https://sepolia.etherscan.io/tx/0x290d0b2a92db21e9e34545b99fb18514fa93789b8552ca997bb44f256473f5d5",
+        "gas": "128515"
+      },
+      {
+        "id": "t1:ext",
+        "label": "Sốc: giá ngoại sinh WETH → 1,950 USD (setExternalPrice)",
+        "hash": "0x0f49ed22189ce7cd4a772c9ee9be3efa3b285e0246a159828c32b2dd8ebe4972",
+        "url": "https://sepolia.etherscan.io/tx/0x0f49ed22189ce7cd4a772c9ee9be3efa3b285e0246a159828c32b2dd8ebe4972",
+        "gas": "34086"
+      },
+      {
+        "id": "t1:pull",
+        "label": "Sốc: bán WETH vào bể, giá bể → 1,950 USD",
+        "hash": "0xa701bbc16f9acf81a1b676b814e6567d5988e55ccc4b0406fd451a73c60861b2",
+        "url": "https://sepolia.etherscan.io/tx/0xa701bbc16f9acf81a1b676b814e6567d5988e55ccc4b0406fd451a73c60861b2",
+        "gas": "112190"
+      },
+      {
+        "id": "t1:liq:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E",
+        "label": "Tick 1 · thanh lý 0xF467…6F9E · thu giữ WBTC · trả hộ 10,806 USDC · Π=661",
+        "hash": "0x78f980a127f1cb172d622d3f534831eb3e947ef810e484abc66b49de7dc9b51b",
+        "url": "https://sepolia.etherscan.io/tx/0x78f980a127f1cb172d622d3f534831eb3e947ef810e484abc66b49de7dc9b51b",
+        "gas": "267246"
+      },
+      {
+        "id": "t1:sell:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E",
+        "label": "Tick 1 · bán WBTC vào bể",
+        "hash": "0xa0167efe27534d76a99cb373de52e007e48e702977ea5ef0ec0985a1c8883b79",
+        "url": "https://sepolia.etherscan.io/tx/0xa0167efe27534d76a99cb373de52e007e48e702977ea5ef0ec0985a1c8883b79",
+        "gas": "100574"
+      },
+      {
+        "id": "t1:arb:WETH",
+        "label": "Tick 1 · arbitrageur kéo bể WETH",
+        "hash": "0x2357a9a65ff68e3c1d171b19ea90005bbf0a9ed5f9680ae6bec6c22c2169cf8b",
+        "url": "https://sepolia.etherscan.io/tx/0x2357a9a65ff68e3c1d171b19ea90005bbf0a9ed5f9680ae6bec6c22c2169cf8b",
+        "gas": "112166"
+      },
+      {
+        "id": "t1:arb:WBTC",
+        "label": "Tick 1 · arbitrageur kéo bể WBTC",
+        "hash": "0x0848d066e12a21e321bfee507336e15130e968d98eba596c59d1a037f14db7c4",
+        "url": "https://sepolia.etherscan.io/tx/0x0848d066e12a21e321bfee507336e15130e968d98eba596c59d1a037f14db7c4",
+        "gas": "112187"
+      },
+      {
+        "id": "t1:arb:LINK",
+        "label": "Tick 1 · arbitrageur kéo bể LINK",
+        "hash": null,
+        "url": null,
+        "gas": "0"
+      },
+      {
+        "id": "t2:liq:0xd11C41d041054762475aBf51b3E00150ED07b3ae",
+        "label": "Tick 2 · thanh lý 0xd11C…b3ae · thu giữ WBTC · trả hộ 21,904 USDC · Π=1,052",
+        "hash": "0x3a041d49f3a63b1410b4c78e17111dbc7a6807b863400231605e26428e9216bf",
+        "url": "https://sepolia.etherscan.io/tx/0x3a041d49f3a63b1410b4c78e17111dbc7a6807b863400231605e26428e9216bf",
+        "gas": "267246"
+      },
+      {
+        "id": "t2:sell:0xd11C41d041054762475aBf51b3E00150ED07b3ae",
+        "label": "Tick 2 · bán WBTC vào bể",
+        "hash": "0x626e3359b2faa9673493e59a377c73cff8c06f2d7cb278d9cdc5eab04327505b",
+        "url": "https://sepolia.etherscan.io/tx/0x626e3359b2faa9673493e59a377c73cff8c06f2d7cb278d9cdc5eab04327505b",
+        "gas": "100574"
+      },
+      {
+        "id": "t2:arb:WETH",
+        "label": "Tick 2 · arbitrageur kéo bể WETH",
+        "hash": "0xe3d9c9bd18b7b7edbbad917dbc2c39286321aab9a4368205a1955604ac784ee0",
+        "url": "https://sepolia.etherscan.io/tx/0xe3d9c9bd18b7b7edbbad917dbc2c39286321aab9a4368205a1955604ac784ee0",
+        "gas": "112166"
+      },
+      {
+        "id": "t2:arb:WBTC",
+        "label": "Tick 2 · arbitrageur kéo bể WBTC",
+        "hash": "0x0ae1561694a6dbc0040eb36540373318ae3b3e7207d090973e9fcd3159754fad",
+        "url": "https://sepolia.etherscan.io/tx/0x0ae1561694a6dbc0040eb36540373318ae3b3e7207d090973e9fcd3159754fad",
+        "gas": "112187"
+      },
+      {
+        "id": "t2:arb:LINK",
+        "label": "Tick 2 · arbitrageur kéo bể LINK",
+        "hash": null,
+        "url": null,
+        "gas": "0"
+      },
+      {
+        "id": "t3:arb:WETH",
+        "label": "Tick 3 · arbitrageur kéo bể WETH",
+        "hash": "0x87a5aae5b04cb2cef6c44e0bf178cd04eb44def2668331ef4ac4cae5a262331b",
+        "url": "https://sepolia.etherscan.io/tx/0x87a5aae5b04cb2cef6c44e0bf178cd04eb44def2668331ef4ac4cae5a262331b",
+        "gas": "112166"
+      },
+      {
+        "id": "t3:arb:WBTC",
+        "label": "Tick 3 · arbitrageur kéo bể WBTC",
+        "hash": "0xcf5217771ca424510e62990e3432d003816de4fdbc457224141607fc222883b1",
+        "url": "https://sepolia.etherscan.io/tx/0xcf5217771ca424510e62990e3432d003816de4fdbc457224141607fc222883b1",
+        "gas": "112187"
+      },
+      {
+        "id": "t3:arb:LINK",
+        "label": "Tick 3 · arbitrageur kéo bể LINK",
+        "hash": null,
+        "url": null,
+        "gas": "0"
+      },
+      {
+        "id": "t4:arb:WETH",
+        "label": "Tick 4 · arbitrageur kéo bể WETH",
+        "hash": "0x225db4d2e816c306a1106f8610927e252aacf618abafe5b31a4a159ed48b623c",
+        "url": "https://sepolia.etherscan.io/tx/0x225db4d2e816c306a1106f8610927e252aacf618abafe5b31a4a159ed48b623c",
+        "gas": "112166"
+      },
+      {
+        "id": "t4:arb:WBTC",
+        "label": "Tick 4 · arbitrageur kéo bể WBTC",
+        "hash": "0xd9bb7164b9e9d421e1fa30d578fa5dd58996046bb69872b3ee399a7867f115f8",
+        "url": "https://sepolia.etherscan.io/tx/0xd9bb7164b9e9d421e1fa30d578fa5dd58996046bb69872b3ee399a7867f115f8",
+        "gas": "112187"
+      },
+      {
+        "id": "t4:arb:LINK",
+        "label": "Tick 4 · arbitrageur kéo bể LINK",
+        "hash": null,
+        "url": null,
+        "gas": "0"
+      },
+      {
+        "id": "t5:arb:WETH",
+        "label": "Tick 5 · arbitrageur kéo bể WETH",
+        "hash": "0x8fbf3fd481eba3dc6f932181cfef74f248c077773195bbe597298187e75d528f",
+        "url": "https://sepolia.etherscan.io/tx/0x8fbf3fd481eba3dc6f932181cfef74f248c077773195bbe597298187e75d528f",
+        "gas": "112166"
+      },
+      {
+        "id": "t5:arb:WBTC",
+        "label": "Tick 5 · arbitrageur kéo bể WBTC",
+        "hash": "0x13747a341b9c462f61735cd3717c96d59eb03cd2eb585bdb35c0f32af95037d8",
+        "url": "https://sepolia.etherscan.io/tx/0x13747a341b9c462f61735cd3717c96d59eb03cd2eb585bdb35c0f32af95037d8",
+        "gas": "112187"
+      },
+      {
+        "id": "t5:arb:LINK",
+        "label": "Tick 5 · arbitrageur kéo bể LINK",
+        "hash": null,
+        "url": null,
+        "gas": "0"
+      },
+      {
+        "id": "t6:arb:WETH",
+        "label": "Tick 6 · arbitrageur kéo bể WETH",
+        "hash": "0xed36759f9da72c0af4f60401fda5cff4ed542a0f8aaa16d698fa763d26ed1af0",
+        "url": "https://sepolia.etherscan.io/tx/0xed36759f9da72c0af4f60401fda5cff4ed542a0f8aaa16d698fa763d26ed1af0",
+        "gas": "112166"
+      },
+      {
+        "id": "t6:arb:WBTC",
+        "label": "Tick 6 · arbitrageur kéo bể WBTC",
+        "hash": "0x62e7f095aa5a491bcd36f0fe1662d999c57319b6d2133a35b41e568b817d989c",
+        "url": "https://sepolia.etherscan.io/tx/0x62e7f095aa5a491bcd36f0fe1662d999c57319b6d2133a35b41e568b817d989c",
+        "gas": "112187"
+      },
+      {
+        "id": "t6:arb:LINK",
+        "label": "Tick 6 · arbitrageur kéo bể LINK",
+        "hash": null,
+        "url": null,
+        "gas": "0"
+      }
+    ]
+  },
+  "external": {
+    "summary": {
+      "mode": "external",
+      "network": "sepolia",
+      "chainId": 11155111,
+      "explorer": "https://sepolia.etherscan.io",
+      "params": {
+        "N": 8,
+        "TICKS": 6,
+        "SEED": 42,
+        "DEPTH": 1,
+        "SHOCK_PCT": 0.35,
+        "GAS_USD": 20,
+        "KAPPA": 0.5,
+        "S": 1,
+        "RECOVERY": 0.08,
+        "ACTIVE_RATIO": 0.3,
+        "MODES": [
+          "amm",
+          "external"
+        ]
+      },
+      "nBorrowers": 8,
+      "liquidationEvents": 1,
+      "stalled": 0,
+      "debtLiquidated": 10805.705333556,
+      "indirectShare": 0,
+      "badDebt": 0,
+      "bonusPaid": 864.4564266844809,
+      "minWBTC": 58598.079791187454,
+      "minLINK": 15,
+      "totalGasUsed": "15200155",
+      "txCount": 98,
+      "contracts": {
+        "lending": "0x12e7F5414740a5e96e278142dC08B36796581fb6",
+        "oracle": "0x4ca07b28C48bc28AdD663c4aa43F906Fd4B2c65a",
+        "usdc": "0x024c74A046FF407b93A3a393FaB8BD203947A98c",
+        "pools": {
+          "WETH": "0x4972f926904DD256640B75450C005e1bc61d806A",
+          "WBTC": "0x8C6461fb76197E9E8358adeAeB1dC6E4ea6F6e7E",
+          "LINK": "0xD90ef7327A39265C10829A0cACAfcACe3020a96e"
+        }
+      },
+      "L": 864.4564266844809
+    },
+    "rows": [
+      {
+        "tick": 1,
+        "WETH": 1951.0436355924473,
+        "WBTC": 58598.079791187454,
+        "LINK": 15,
+        "hfBelow1": 0,
+        "liqCum": 1,
+        "badDebt": 0
+      },
+      {
+        "tick": 2,
+        "WETH": 1950.9602699746376,
+        "WBTC": 58710.40222215394,
+        "LINK": 15,
+        "hfBelow1": 0,
+        "liqCum": 1,
+        "badDebt": 0
+      },
+      {
+        "tick": 3,
+        "WETH": 1950.8835636074734,
+        "WBTC": 58813.725331437716,
+        "LINK": 15,
+        "hfBelow1": 0,
+        "liqCum": 1,
+        "badDebt": 0
+      },
+      {
+        "tick": 4,
+        "WETH": 1950.8129845424878,
+        "WBTC": 58908.770146678224,
+        "LINK": 15,
+        "hfBelow1": 0,
+        "liqCum": 1,
+        "badDebt": 0
+      },
+      {
+        "tick": 5,
+        "WETH": 1950.7480433340766,
+        "WBTC": 58996.19992384238,
+        "LINK": 15,
+        "hfBelow1": 0,
+        "liqCum": 1,
+        "badDebt": 0
+      },
+      {
+        "tick": 6,
+        "WETH": 1950.6882896331006,
+        "WBTC": 59076.624791916896,
+        "LINK": 15,
+        "hfBelow1": 0,
+        "liqCum": 1,
+        "badDebt": 0
+      }
+    ],
+    "events": [
+      {
+        "tick": 1,
+        "group": 0,
+        "asset": "WBTC",
+        "debtCovered": 10805.705333556,
+        "bonus": 864.4564266844809,
+        "profit": 660.9471203547164,
+        "hash": "0xf9785cb5ea67891c397c4cdb9e1a802754eb29749dfcabac76f72fde90221825",
+        "url": "https://sepolia.etherscan.io/tx/0xf9785cb5ea67891c397c4cdb9e1a802754eb29749dfcabac76f72fde90221825"
+      }
+    ],
+    "txs": [
+      {
+        "id": "setparams",
+        "label": "Leader đặt κ=0.5, s=1 (setParams)",
+        "hash": "0xa26905ea616181941a858dfe7a92d12d55cdec74dd0c025044b3301995d3c85a",
+        "url": "https://sepolia.etherscan.io/tx/0xa26905ea616181941a858dfe7a92d12d55cdec74dd0c025044b3301995d3c85a",
+        "gas": "23513"
+      },
+      {
+        "id": "fund:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE",
+        "label": "cấp ETH cho 0xf2D7…79fE",
+        "hash": "0x1b01550db10c49872fcbcea5b047bca392b02bf0a850f8ee91a4b7bb844ceae4",
+        "url": "https://sepolia.etherscan.io/tx/0x1b01550db10c49872fcbcea5b047bca392b02bf0a850f8ee91a4b7bb844ceae4",
+        "gas": "21000"
+      },
+      {
+        "id": "fund:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E",
+        "label": "cấp ETH cho 0xF467…6F9E",
+        "hash": "0x36a69c2943adda453f50756aafbc955a94293f38d7fdce22919410c2b427e7f6",
+        "url": "https://sepolia.etherscan.io/tx/0x36a69c2943adda453f50756aafbc955a94293f38d7fdce22919410c2b427e7f6",
+        "gas": "21000"
+      },
+      {
+        "id": "fund:0xd11C41d041054762475aBf51b3E00150ED07b3ae",
+        "label": "cấp ETH cho 0xd11C…b3ae",
+        "hash": "0x8fdbec1a712be03207f8d38c42bf1873fa713e7bc2ad5987c816335280d099e2",
+        "url": "https://sepolia.etherscan.io/tx/0x8fdbec1a712be03207f8d38c42bf1873fa713e7bc2ad5987c816335280d099e2",
+        "gas": "21000"
+      },
+      {
+        "id": "fund:0xAD12734531A13a7Bd9EF21C813096b7e797296D3",
+        "label": "cấp ETH cho 0xAD12…96D3",
+        "hash": "0xd49f11b69993fbf8dd4b9c38825a09382c9ae6c10f2e582a569eef020275d4c9",
+        "url": "https://sepolia.etherscan.io/tx/0xd49f11b69993fbf8dd4b9c38825a09382c9ae6c10f2e582a569eef020275d4c9",
+        "gas": "21000"
+      },
+      {
+        "id": "fund:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9",
+        "label": "cấp ETH cho 0x1178…75C9",
+        "hash": "0xb94749ce76163373f6ec9b8696e1715ce12f29d239d889ec7aee8329de2a9a32",
+        "url": "https://sepolia.etherscan.io/tx/0xb94749ce76163373f6ec9b8696e1715ce12f29d239d889ec7aee8329de2a9a32",
+        "gas": "21000"
+      },
+      {
+        "id": "fund:0x1D56823D1427e334Ed020798F011E97129e230EC",
+        "label": "cấp ETH cho 0x1D56…30EC",
+        "hash": "0xf0964414a8c7a9574b43b2d003840ef983c3e6b0a670140f4b90f74b08974718",
+        "url": "https://sepolia.etherscan.io/tx/0xf0964414a8c7a9574b43b2d003840ef983c3e6b0a670140f4b90f74b08974718",
+        "gas": "21000"
+      },
+      {
+        "id": "fund:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4",
+        "label": "cấp ETH cho 0x7866…aEB4",
+        "hash": "0xe02fe02e896b00ffae8291367a52ee18a3af86e3ac3b172788f7947fbaefcade",
+        "url": "https://sepolia.etherscan.io/tx/0xe02fe02e896b00ffae8291367a52ee18a3af86e3ac3b172788f7947fbaefcade",
+        "gas": "21000"
+      },
+      {
+        "id": "fund:0xfEb06235854E79837C8761E81F9eb7cf33024591",
+        "label": "cấp ETH cho 0xfEb0…4591",
+        "hash": "0x9ed14c28bc466f48d04f7efe483e7cfe33390acdaf67473277d4602ab24615b3",
+        "url": "https://sepolia.etherscan.io/tx/0x9ed14c28bc466f48d04f7efe483e7cfe33390acdaf67473277d4602ab24615b3",
+        "gas": "21000"
+      },
+      {
+        "id": "fund:0xee34A9174948b5CDABE090467BAB3446424ABa62",
+        "label": "cấp ETH cho 0xee34…Ba62",
+        "hash": "0xfc43c1c656225419fa9b99b640a7261b5c0e66bae4ec02dbfd40a42227b3255a",
+        "url": "https://sepolia.etherscan.io/tx/0xfc43c1c656225419fa9b99b640a7261b5c0e66bae4ec02dbfd40a42227b3255a",
+        "gas": "21000"
+      },
+      {
+        "id": "fund:0x13dfd63ec2c8064967f4B178032Ce3F126e195Db",
+        "label": "cấp ETH cho 0x13df…95Db",
+        "hash": "0xce8f18cd508e3b1b4ad092a99b521651fae0f2d0d1567adbaaae305027310a70",
+        "url": "https://sepolia.etherscan.io/tx/0xce8f18cd508e3b1b4ad092a99b521651fae0f2d0d1567adbaaae305027310a70",
+        "gas": "21000"
+      },
+      {
+        "id": "mint:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE:WETH",
+        "label": "mint WETH cho 0xf2D7…79fE",
+        "hash": "0x6b5ed1e22f5a7d214cdbc44a89918e8b1f2776a695bd21a8236b1cf94a6bb234",
+        "url": "https://sepolia.etherscan.io/tx/0x6b5ed1e22f5a7d214cdbc44a89918e8b1f2776a695bd21a8236b1cf94a6bb234",
+        "gas": "142610"
+      },
+      {
+        "id": "appr:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE:WETH",
+        "label": "approve WETH",
+        "hash": "0xd6cf7eac5b3262bfbec674ac0808b3ed61cfc0d1838da8c2d8418444b24d0a89",
+        "url": "https://sepolia.etherscan.io/tx/0xd6cf7eac5b3262bfbec674ac0808b3ed61cfc0d1838da8c2d8418444b24d0a89",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE:WETH",
+        "label": "deposit WETH",
+        "hash": "0xdcd74b9541659178a60ef6b2682c2d540da62c8f4ab407b3ac4f33b1801d9f49",
+        "url": "https://sepolia.etherscan.io/tx/0xdcd74b9541659178a60ef6b2682c2d540da62c8f4ab407b3ac4f33b1801d9f49",
+        "gas": "584568"
+      },
+      {
+        "id": "mint:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE:WBTC",
+        "label": "mint WBTC cho 0xf2D7…79fE",
+        "hash": "0xb7f26811f8b24a983c0122f78490dadd0db139447fec6aaddd36d8f7ac64b8a8",
+        "url": "https://sepolia.etherscan.io/tx/0xb7f26811f8b24a983c0122f78490dadd0db139447fec6aaddd36d8f7ac64b8a8",
+        "gas": "142610"
+      },
+      {
+        "id": "appr:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE:WBTC",
+        "label": "approve WBTC",
+        "hash": "0x950c7dedaf38befb4bf25aa473923bd070234f393908d66b3f80864f8dbe6705",
+        "url": "https://sepolia.etherscan.io/tx/0x950c7dedaf38befb4bf25aa473923bd070234f393908d66b3f80864f8dbe6705",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE:WBTC",
+        "label": "deposit WBTC",
+        "hash": "0x417578d4f07797ad6e2c8da388c27eab97cc68df909e41481df7504a6dcd55fe",
+        "url": "https://sepolia.etherscan.io/tx/0x417578d4f07797ad6e2c8da388c27eab97cc68df909e41481df7504a6dcd55fe",
+        "gas": "256038"
+      },
+      {
+        "id": "borrow:0xf2D7c09b0CA3758bCd77c6E9af595b3200e779fE",
+        "label": "vay 32,574 USDC (0xf2D7…79fE)",
+        "hash": "0xc3adae519c039511573df67233e7ab3879af44c32844ca083c33c15d6c58e5ee",
+        "url": "https://sepolia.etherscan.io/tx/0xc3adae519c039511573df67233e7ab3879af44c32844ca083c33c15d6c58e5ee",
+        "gas": "296944"
+      },
+      {
+        "id": "mint:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E:WETH",
+        "label": "mint WETH cho 0xF467…6F9E",
+        "hash": "0x58ca122006429577eed9b2923768c73d5e536c10bbddb089257de44551381b3e",
+        "url": "https://sepolia.etherscan.io/tx/0x58ca122006429577eed9b2923768c73d5e536c10bbddb089257de44551381b3e",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E:WETH",
+        "label": "approve WETH",
+        "hash": "0x42c28f123afd21a5c08830bf504dca702e6fa2ddb6f10789c0c7151a08863312",
+        "url": "https://sepolia.etherscan.io/tx/0x42c28f123afd21a5c08830bf504dca702e6fa2ddb6f10789c0c7151a08863312",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E:WETH",
+        "label": "deposit WETH",
+        "hash": "0x62ac35bc0306c89f29dc4b88b7660985afd8ab431c563788d1d5ea24bfec6731",
+        "url": "https://sepolia.etherscan.io/tx/0x62ac35bc0306c89f29dc4b88b7660985afd8ab431c563788d1d5ea24bfec6731",
+        "gas": "388728"
+      },
+      {
+        "id": "mint:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E:WBTC",
+        "label": "mint WBTC cho 0xF467…6F9E",
+        "hash": "0x0933fb61cbd6939f904094564e6ae30008162465fb57608a19cf7d5e51f8b1aa",
+        "url": "https://sepolia.etherscan.io/tx/0x0933fb61cbd6939f904094564e6ae30008162465fb57608a19cf7d5e51f8b1aa",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E:WBTC",
+        "label": "approve WBTC",
+        "hash": "0x0bc58cb639867b35f5113fc19cb694f57990cebe51c8ab67ac6a6c252b1677ae",
+        "url": "https://sepolia.etherscan.io/tx/0x0bc58cb639867b35f5113fc19cb694f57990cebe51c8ab67ac6a6c252b1677ae",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E:WBTC",
+        "label": "deposit WBTC",
+        "hash": "0x056fc84a56a3a5baf3a147a2f446429ef5e855cde598298b451215b1f27f9a56",
+        "url": "https://sepolia.etherscan.io/tx/0x056fc84a56a3a5baf3a147a2f446429ef5e855cde598298b451215b1f27f9a56",
+        "gas": "158118"
+      },
+      {
+        "id": "borrow:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E",
+        "label": "vay 21,611 USDC (0xF467…6F9E)",
+        "hash": "0x6eaed22a8ecf532588188bb69c0970c1ceda566bdc168b1db4d7ba8a509df7b0",
+        "url": "https://sepolia.etherscan.io/tx/0x6eaed22a8ecf532588188bb69c0970c1ceda566bdc168b1db4d7ba8a509df7b0",
+        "gas": "296944"
+      },
+      {
+        "id": "mint:0xd11C41d041054762475aBf51b3E00150ED07b3ae:WETH",
+        "label": "mint WETH cho 0xd11C…b3ae",
+        "hash": "0x8ab8679df7a1d265fba4505a93696b09748c192f6a76d93781bd2a2a91224944",
+        "url": "https://sepolia.etherscan.io/tx/0x8ab8679df7a1d265fba4505a93696b09748c192f6a76d93781bd2a2a91224944",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0xd11C41d041054762475aBf51b3E00150ED07b3ae:WETH",
+        "label": "approve WETH",
+        "hash": "0x1c27dd923c8f78276d963b28c2aea551c01e5252f13c1c3f5224920340d5e7cd",
+        "url": "https://sepolia.etherscan.io/tx/0x1c27dd923c8f78276d963b28c2aea551c01e5252f13c1c3f5224920340d5e7cd",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xd11C41d041054762475aBf51b3E00150ED07b3ae:WETH",
+        "label": "deposit WETH",
+        "hash": "0x8f76e7f9a2cf27f0741219c2975c4eae1bbcb3d7efad7a64b6a1c062375ee37e",
+        "url": "https://sepolia.etherscan.io/tx/0x8f76e7f9a2cf27f0741219c2975c4eae1bbcb3d7efad7a64b6a1c062375ee37e",
+        "gas": "388728"
+      },
+      {
+        "id": "mint:0xd11C41d041054762475aBf51b3E00150ED07b3ae:WBTC",
+        "label": "mint WBTC cho 0xd11C…b3ae",
+        "hash": "0x7dabb015e538753ac3415d9367eab16c0981aa16ade0212bc126d08e86a2558a",
+        "url": "https://sepolia.etherscan.io/tx/0x7dabb015e538753ac3415d9367eab16c0981aa16ade0212bc126d08e86a2558a",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0xd11C41d041054762475aBf51b3E00150ED07b3ae:WBTC",
+        "label": "approve WBTC",
+        "hash": "0x24d8b7aa9b14feef287ed63ebd08cf401690d7e0fc0e7ac208bbcf9952423c5f",
+        "url": "https://sepolia.etherscan.io/tx/0x24d8b7aa9b14feef287ed63ebd08cf401690d7e0fc0e7ac208bbcf9952423c5f",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xd11C41d041054762475aBf51b3E00150ED07b3ae:WBTC",
+        "label": "deposit WBTC",
+        "hash": "0x3e70eec09c7775b8884fb187f917e8d75f0f47fea28fa68911492931927f04bc",
+        "url": "https://sepolia.etherscan.io/tx/0x3e70eec09c7775b8884fb187f917e8d75f0f47fea28fa68911492931927f04bc",
+        "gas": "158118"
+      },
+      {
+        "id": "borrow:0xd11C41d041054762475aBf51b3E00150ED07b3ae",
+        "label": "vay 43,808 USDC (0xd11C…b3ae)",
+        "hash": "0x43fad237f629e06e76fe4af304119cb67a0b4ecc74b206286ad95b15078d5ce7",
+        "url": "https://sepolia.etherscan.io/tx/0x43fad237f629e06e76fe4af304119cb67a0b4ecc74b206286ad95b15078d5ce7",
+        "gas": "296944"
+      },
+      {
+        "id": "mint:0xAD12734531A13a7Bd9EF21C813096b7e797296D3:WBTC",
+        "label": "mint WBTC cho 0xAD12…96D3",
+        "hash": "0x5ec93a4f7c57077f2fef320016748277d86abad96c39176f4b80b6d30bf48fd8",
+        "url": "https://sepolia.etherscan.io/tx/0x5ec93a4f7c57077f2fef320016748277d86abad96c39176f4b80b6d30bf48fd8",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0xAD12734531A13a7Bd9EF21C813096b7e797296D3:WBTC",
+        "label": "approve WBTC",
+        "hash": "0x01828135ad76a8ed50a23a42cc9305349493c9f2ad9996c06d3730c0507e29ec",
+        "url": "https://sepolia.etherscan.io/tx/0x01828135ad76a8ed50a23a42cc9305349493c9f2ad9996c06d3730c0507e29ec",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0xAD12734531A13a7Bd9EF21C813096b7e797296D3:WBTC",
+        "label": "deposit WBTC",
+        "hash": "0x8e7c5ed4f8d0c2af67616c29bd6358a8dc158d5150549423cdb8493dd1bc1c4c",
+        "url": "https://sepolia.etherscan.io/tx/0x8e7c5ed4f8d0c2af67616c29bd6358a8dc158d5150549423cdb8493dd1bc1c4c",
+        "gas": "388728"
+      },
+      {
+        "id": "mint:0xAD12734531A13a7Bd9EF21C813096b7e797296D3:LINK",
+        "label": "mint LINK cho 0xAD12…96D3",
+        "hash": "0x5842cfba4db9ff02b3bc8c3b970e1ed717be077bf3b25decdcbe216640f06ee8",
+        "url": "https://sepolia.etherscan.io/tx/0x5842cfba4db9ff02b3bc8c3b970e1ed717be077bf3b25decdcbe216640f06ee8",
+        "gas": "142634"
+      },
+      {
+        "id": "appr:0xAD12734531A13a7Bd9EF21C813096b7e797296D3:LINK",
+        "label": "approve LINK",
+        "hash": "0x1c1216df60cb750a39de8e83a8bcba7c73287d4cdd1c8efeb9806fe4befdc9b8",
+        "url": "https://sepolia.etherscan.io/tx/0x1c1216df60cb750a39de8e83a8bcba7c73287d4cdd1c8efeb9806fe4befdc9b8",
+        "gas": "128227"
+      },
+      {
+        "id": "dep:0xAD12734531A13a7Bd9EF21C813096b7e797296D3:LINK",
+        "label": "deposit LINK",
+        "hash": "0xed160e2fcfd74b333e78f6dba2941f04e44d0fcb98616d619f158baeac9e5ba9",
+        "url": "https://sepolia.etherscan.io/tx/0xed160e2fcfd74b333e78f6dba2941f04e44d0fcb98616d619f158baeac9e5ba9",
+        "gas": "256050"
+      },
+      {
+        "id": "borrow:0xAD12734531A13a7Bd9EF21C813096b7e797296D3",
+        "label": "vay 35,632 USDC (0xAD12…96D3)",
+        "hash": "0x88c03fe299eac2d23f7c8ecef32486265dd5070365cb70ca4206811815f6c779",
+        "url": "https://sepolia.etherscan.io/tx/0x88c03fe299eac2d23f7c8ecef32486265dd5070365cb70ca4206811815f6c779",
+        "gas": "296944"
+      },
+      {
+        "id": "mint:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9:WBTC",
+        "label": "mint WBTC cho 0x1178…75C9",
+        "hash": "0xd50a592efde806aa5a57f3b4d1b18dab046ecd3c987f4be3504c6a19c34a53c1",
+        "url": "https://sepolia.etherscan.io/tx/0xd50a592efde806aa5a57f3b4d1b18dab046ecd3c987f4be3504c6a19c34a53c1",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9:WBTC",
+        "label": "approve WBTC",
+        "hash": "0x4e5c4c81b60e49422e83148a2c841acf1bbb4527fc4989f801666eff5408b114",
+        "url": "https://sepolia.etherscan.io/tx/0x4e5c4c81b60e49422e83148a2c841acf1bbb4527fc4989f801666eff5408b114",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9:WBTC",
+        "label": "deposit WBTC",
+        "hash": "0x328f0552a0e27618704f0d93a56dba6c1d4a1cfd3f2a7fc160515981f73d6dda",
+        "url": "https://sepolia.etherscan.io/tx/0x328f0552a0e27618704f0d93a56dba6c1d4a1cfd3f2a7fc160515981f73d6dda",
+        "gas": "388728"
+      },
+      {
+        "id": "mint:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9:LINK",
+        "label": "mint LINK cho 0x1178…75C9",
+        "hash": "0xb5a2e08c676281bd4cc910cc2a36db156fefc0e2380b99d9d0b1a7647cd15da5",
+        "url": "https://sepolia.etherscan.io/tx/0xb5a2e08c676281bd4cc910cc2a36db156fefc0e2380b99d9d0b1a7647cd15da5",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9:LINK",
+        "label": "approve LINK",
+        "hash": "0xf073eaebab194fd5d2fc57709a126474e889c19e5618a7f5b30e7da30a43f32f",
+        "url": "https://sepolia.etherscan.io/tx/0xf073eaebab194fd5d2fc57709a126474e889c19e5618a7f5b30e7da30a43f32f",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9:LINK",
+        "label": "deposit LINK",
+        "hash": "0xb001ada2e8d4bc28d58d0c99fcb5b36d4b60f95f81a2047599805646a78c92bc",
+        "url": "https://sepolia.etherscan.io/tx/0xb001ada2e8d4bc28d58d0c99fcb5b36d4b60f95f81a2047599805646a78c92bc",
+        "gas": "158118"
+      },
+      {
+        "id": "borrow:0x1178c3eaa090dCA791810b60A9CC143c31cd75C9",
+        "label": "vay 35,343 USDC (0x1178…75C9)",
+        "hash": "0xfba75a4b811ded5ecfcc41138c9e7db2ac710e90bea9161b1cee5dc8c2349eb3",
+        "url": "https://sepolia.etherscan.io/tx/0xfba75a4b811ded5ecfcc41138c9e7db2ac710e90bea9161b1cee5dc8c2349eb3",
+        "gas": "296944"
+      },
+      {
+        "id": "mint:0x1D56823D1427e334Ed020798F011E97129e230EC:WBTC",
+        "label": "mint WBTC cho 0x1D56…30EC",
+        "hash": "0x10ede14df07d24030bdd85f6787ff570d22cbc79044d5678ddbfc41bf5431bfc",
+        "url": "https://sepolia.etherscan.io/tx/0x10ede14df07d24030bdd85f6787ff570d22cbc79044d5678ddbfc41bf5431bfc",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0x1D56823D1427e334Ed020798F011E97129e230EC:WBTC",
+        "label": "approve WBTC",
+        "hash": "0xc16a8c6b9e8d977262d4b168491a182429ec7f750784c853e03e51b0aed2f1b3",
+        "url": "https://sepolia.etherscan.io/tx/0xc16a8c6b9e8d977262d4b168491a182429ec7f750784c853e03e51b0aed2f1b3",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0x1D56823D1427e334Ed020798F011E97129e230EC:WBTC",
+        "label": "deposit WBTC",
+        "hash": "0xe2be40c3e113bab9ce5a36b53646b3bab4ed954d77d99432da882465f745ec7f",
+        "url": "https://sepolia.etherscan.io/tx/0xe2be40c3e113bab9ce5a36b53646b3bab4ed954d77d99432da882465f745ec7f",
+        "gas": "388728"
+      },
+      {
+        "id": "mint:0x1D56823D1427e334Ed020798F011E97129e230EC:LINK",
+        "label": "mint LINK cho 0x1D56…30EC",
+        "hash": "0xc8216f09a993c96e9204dc4802249568698a8b83cffe1b0fbcad6b5434f97817",
+        "url": "https://sepolia.etherscan.io/tx/0xc8216f09a993c96e9204dc4802249568698a8b83cffe1b0fbcad6b5434f97817",
+        "gas": "142622"
+      },
+      {
+        "id": "appr:0x1D56823D1427e334Ed020798F011E97129e230EC:LINK",
+        "label": "approve LINK",
+        "hash": "0x415c525d584a24978702e82b76a0dedbf948b126eb2f80b25a022737fc5ec126",
+        "url": "https://sepolia.etherscan.io/tx/0x415c525d584a24978702e82b76a0dedbf948b126eb2f80b25a022737fc5ec126",
+        "gas": "128215"
+      },
+      {
+        "id": "dep:0x1D56823D1427e334Ed020798F011E97129e230EC:LINK",
+        "label": "deposit LINK",
+        "hash": "0xf28135a45e9dee8830d9068c3b7be6135dccfd977b3449c2ab8c2748663e17d6",
+        "url": "https://sepolia.etherscan.io/tx/0xf28135a45e9dee8830d9068c3b7be6135dccfd977b3449c2ab8c2748663e17d6",
+        "gas": "158118"
+      },
+      {
+        "id": "borrow:0x1D56823D1427e334Ed020798F011E97129e230EC",
+        "label": "vay 35,845 USDC (0x1D56…30EC)",
+        "hash": "0x9b6c441d22facd62eb1d9e33a1355660fc67b17781fdeb65a085355ab0e07efa",
+        "url": "https://sepolia.etherscan.io/tx/0x9b6c441d22facd62eb1d9e33a1355660fc67b17781fdeb65a085355ab0e07efa",
+        "gas": "296944"
+      },
+      {
+        "id": "umint:0x1D56823D1427e334Ed020798F011E97129e230EC",
+        "label": "mint USDC trả nợ cho 0x1D56…30EC",
+        "hash": "0x84ba332fd069ee75efdb2a4f387d19fd36f3019caa04d2e4ed97ddbc86210873",
+        "url": "https://sepolia.etherscan.io/tx/0x84ba332fd069ee75efdb2a4f387d19fd36f3019caa04d2e4ed97ddbc86210873",
+        "gas": "44726"
+      },
+      {
+        "id": "uappr:0x1D56823D1427e334Ed020798F011E97129e230EC",
+        "label": "approve USDC",
+        "hash": "0xed22843351ad59ac3091d36138eed1394bfa85efc09467bbabea4024922e57b8",
+        "url": "https://sepolia.etherscan.io/tx/0xed22843351ad59ac3091d36138eed1394bfa85efc09467bbabea4024922e57b8",
+        "gas": "128515"
+      },
+      {
+        "id": "mint:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4:LINK",
+        "label": "mint LINK cho 0x7866…aEB4",
+        "hash": "0x350db934e585773c7ca69b5aa10043f11aef2d195a7905bc21b2fa735882f700",
+        "url": "https://sepolia.etherscan.io/tx/0x350db934e585773c7ca69b5aa10043f11aef2d195a7905bc21b2fa735882f700",
+        "gas": "142634"
+      },
+      {
+        "id": "appr:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4:LINK",
+        "label": "approve LINK",
+        "hash": "0x97110ab727b000bb60b0ed862e827a3b8d51d25ce3edfa5cdaf6821bc0ef9d69",
+        "url": "https://sepolia.etherscan.io/tx/0x97110ab727b000bb60b0ed862e827a3b8d51d25ce3edfa5cdaf6821bc0ef9d69",
+        "gas": "128227"
+      },
+      {
+        "id": "dep:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4:LINK",
+        "label": "deposit LINK",
+        "hash": "0x2584fe17f6b4a3666793bca01fe7a5c7ef2657035bfdabb121109a101234c0d1",
+        "url": "https://sepolia.etherscan.io/tx/0x2584fe17f6b4a3666793bca01fe7a5c7ef2657035bfdabb121109a101234c0d1",
+        "gas": "388740"
+      },
+      {
+        "id": "borrow:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4",
+        "label": "vay 20,937 USDC (0x7866…aEB4)",
+        "hash": "0x49c7b3684c4ddfb6584fd3c311ae77f9dcb12b5538debc8a48a785b7d579caaa",
+        "url": "https://sepolia.etherscan.io/tx/0x49c7b3684c4ddfb6584fd3c311ae77f9dcb12b5538debc8a48a785b7d579caaa",
+        "gas": "288953"
+      },
+      {
+        "id": "umint:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4",
+        "label": "mint USDC trả nợ cho 0x7866…aEB4",
+        "hash": "0xe40d93d269a5274f8760bb4b7b9b871606de33ed8fae9d1706610c9c678cf15b",
+        "url": "https://sepolia.etherscan.io/tx/0xe40d93d269a5274f8760bb4b7b9b871606de33ed8fae9d1706610c9c678cf15b",
+        "gas": "44726"
+      },
+      {
+        "id": "uappr:0x786698C8eEF7Ac82196A50A438cc8aDa384DaEB4",
+        "label": "approve USDC",
+        "hash": "0x697e0304366d17a041d1729e7889603943291198c9e8d397ec18ff90c5d48fe0",
+        "url": "https://sepolia.etherscan.io/tx/0x697e0304366d17a041d1729e7889603943291198c9e8d397ec18ff90c5d48fe0",
+        "gas": "128515"
+      },
+      {
+        "id": "mint:0xfEb06235854E79837C8761E81F9eb7cf33024591:LINK",
+        "label": "mint LINK cho 0xfEb0…4591",
+        "hash": "0xdc9a9f11be475a78862ce02ef7e9f2981c348657fef03641f1b56d25e2b60e2b",
+        "url": "https://sepolia.etherscan.io/tx/0xdc9a9f11be475a78862ce02ef7e9f2981c348657fef03641f1b56d25e2b60e2b",
+        "gas": "142634"
+      },
+      {
+        "id": "appr:0xfEb06235854E79837C8761E81F9eb7cf33024591:LINK",
+        "label": "approve LINK",
+        "hash": "0xcf1fe4083becea37f062980fd535b5fcf5c870c00af3f9d868e5f82ad565465a",
+        "url": "https://sepolia.etherscan.io/tx/0xcf1fe4083becea37f062980fd535b5fcf5c870c00af3f9d868e5f82ad565465a",
+        "gas": "128227"
+      },
+      {
+        "id": "dep:0xfEb06235854E79837C8761E81F9eb7cf33024591:LINK",
+        "label": "deposit LINK",
+        "hash": "0x5880375f781cccd588c46c1d8291babf042407c4fa4a152b345ea3b61537c3ac",
+        "url": "https://sepolia.etherscan.io/tx/0x5880375f781cccd588c46c1d8291babf042407c4fa4a152b345ea3b61537c3ac",
+        "gas": "388740"
+      },
+      {
+        "id": "borrow:0xfEb06235854E79837C8761E81F9eb7cf33024591",
+        "label": "vay 32,843 USDC (0xfEb0…4591)",
+        "hash": "0xba349de5b73ea2936d947617540ebbac2cf01ee3b6952c42fb091205632cb87b",
+        "url": "https://sepolia.etherscan.io/tx/0xba349de5b73ea2936d947617540ebbac2cf01ee3b6952c42fb091205632cb87b",
+        "gas": "288953"
+      },
+      {
+        "id": "umint:0xfEb06235854E79837C8761E81F9eb7cf33024591",
+        "label": "mint USDC trả nợ cho 0xfEb0…4591",
+        "hash": "0x2015956cb735cc3e55de7133b507f9f1fba4a6c67a94726111b57caaa85ec767",
+        "url": "https://sepolia.etherscan.io/tx/0x2015956cb735cc3e55de7133b507f9f1fba4a6c67a94726111b57caaa85ec767",
+        "gas": "44726"
+      },
+      {
+        "id": "uappr:0xfEb06235854E79837C8761E81F9eb7cf33024591",
+        "label": "approve USDC",
+        "hash": "0xf494d10e67c0dd954a818dcf7023a2ecf3850011176e8164db4fab4cf41f59fd",
+        "url": "https://sepolia.etherscan.io/tx/0xf494d10e67c0dd954a818dcf7023a2ecf3850011176e8164db4fab4cf41f59fd",
+        "gas": "128515"
+      },
+      {
+        "id": "liq:umint",
+        "label": "mint USDC cho thanh lý viên",
+        "hash": "0x2c690e825ad6955c11eab49eb12d48d09b231e81c929db99b3c0342b3cfb41d3",
+        "url": "https://sepolia.etherscan.io/tx/0x2c690e825ad6955c11eab49eb12d48d09b231e81c929db99b3c0342b3cfb41d3",
+        "gas": "142634"
+      },
+      {
+        "id": "liq:uappr",
+        "label": "approve USDC (thanh lý viên)",
+        "hash": "0x846b974620d3bc2369e2692ebd0e0205ab7ad5838f8fae96475eaf1aa64faf61",
+        "url": "https://sepolia.etherscan.io/tx/0x846b974620d3bc2369e2692ebd0e0205ab7ad5838f8fae96475eaf1aa64faf61",
+        "gas": "128515"
+      },
+      {
+        "id": "arb:umint",
+        "label": "mint USDC cho arbitrageur",
+        "hash": "0xe72d7ec6f105fc9673d415cee5235a296d0d0aa2b325c1946aa5942df00be3ff",
+        "url": "https://sepolia.etherscan.io/tx/0xe72d7ec6f105fc9673d415cee5235a296d0d0aa2b325c1946aa5942df00be3ff",
+        "gas": "142634"
+      },
+      {
+        "id": "liq:appr:WETH",
+        "label": "approve WETH → bể (thanh lý viên)",
+        "hash": "0x2ec641fd10956958e5b49c8c1a51b119314382c8f21da782510a6454eaf947dc",
+        "url": "https://sepolia.etherscan.io/tx/0x2ec641fd10956958e5b49c8c1a51b119314382c8f21da782510a6454eaf947dc",
+        "gas": "128503"
+      },
+      {
+        "id": "arb:tmint:WETH",
+        "label": "mint WETH cho arbitrageur",
+        "hash": "0x99532d9337bae34e01d807aa5fffd32ed9da25cb0cfdd72acc33ae90977887a5",
+        "url": "https://sepolia.etherscan.io/tx/0x99532d9337bae34e01d807aa5fffd32ed9da25cb0cfdd72acc33ae90977887a5",
+        "gas": "142634"
+      },
+      {
+        "id": "arb:tappr:WETH",
+        "label": "approve WETH → bể (arbitrageur)",
+        "hash": "0xf3f04bfc4331e40d74a943198cb8a974b9ad811f8777895f704c6b17e075700c",
+        "url": "https://sepolia.etherscan.io/tx/0xf3f04bfc4331e40d74a943198cb8a974b9ad811f8777895f704c6b17e075700c",
+        "gas": "128503"
+      },
+      {
+        "id": "arb:uappr:WETH",
+        "label": "approve USDC → bể WETH (arbitrageur)",
+        "hash": "0x39afa479026ba199c347006ca89204c1bf4e3648e778c760ade41fe3cac01999",
+        "url": "https://sepolia.etherscan.io/tx/0x39afa479026ba199c347006ca89204c1bf4e3648e778c760ade41fe3cac01999",
+        "gas": "128503"
+      },
+      {
+        "id": "liq:appr:WBTC",
+        "label": "approve WBTC → bể (thanh lý viên)",
+        "hash": "0x139f89173c75ee7489468b800858265f7e0d5571c91f81c2758f7891ffd3cd65",
+        "url": "https://sepolia.etherscan.io/tx/0x139f89173c75ee7489468b800858265f7e0d5571c91f81c2758f7891ffd3cd65",
+        "gas": "128515"
+      },
+      {
+        "id": "arb:tmint:WBTC",
+        "label": "mint WBTC cho arbitrageur",
+        "hash": "0x51368256034c3a46a46bbd639f26b82718900c1497a78dbcca83db015a567f0d",
+        "url": "https://sepolia.etherscan.io/tx/0x51368256034c3a46a46bbd639f26b82718900c1497a78dbcca83db015a567f0d",
+        "gas": "142622"
+      },
+      {
+        "id": "arb:tappr:WBTC",
+        "label": "approve WBTC → bể (arbitrageur)",
+        "hash": "0xd3f46af2e6f60a98e2db5170b238975c3aa5a17868272cc52c5f0f589c9de368",
+        "url": "https://sepolia.etherscan.io/tx/0xd3f46af2e6f60a98e2db5170b238975c3aa5a17868272cc52c5f0f589c9de368",
+        "gas": "128515"
+      },
+      {
+        "id": "arb:uappr:WBTC",
+        "label": "approve USDC → bể WBTC (arbitrageur)",
+        "hash": "0xca975e53ee106105c44125810598b51df8cda0384161f190dac8eeafeab573a8",
+        "url": "https://sepolia.etherscan.io/tx/0xca975e53ee106105c44125810598b51df8cda0384161f190dac8eeafeab573a8",
+        "gas": "128515"
+      },
+      {
+        "id": "liq:appr:LINK",
+        "label": "approve LINK → bể (thanh lý viên)",
+        "hash": "0xda33200c36f992378eca0e2cf58ca3ddb91e0dad5409a0875504af47dc333681",
+        "url": "https://sepolia.etherscan.io/tx/0xda33200c36f992378eca0e2cf58ca3ddb91e0dad5409a0875504af47dc333681",
+        "gas": "128515"
+      },
+      {
+        "id": "arb:tmint:LINK",
+        "label": "mint LINK cho arbitrageur",
+        "hash": "0x6646a7ff29d5c0dbb54a2aff3ce78cf602d42991abe455bd2c9c74212586a907",
+        "url": "https://sepolia.etherscan.io/tx/0x6646a7ff29d5c0dbb54a2aff3ce78cf602d42991abe455bd2c9c74212586a907",
+        "gas": "142634"
+      },
+      {
+        "id": "arb:tappr:LINK",
+        "label": "approve LINK → bể (arbitrageur)",
+        "hash": "0x5551db55d7b29a53715fe3a51bf7cbc143a71adb0f2f74da1039acfa27a82d85",
+        "url": "https://sepolia.etherscan.io/tx/0x5551db55d7b29a53715fe3a51bf7cbc143a71adb0f2f74da1039acfa27a82d85",
+        "gas": "128515"
+      },
+      {
+        "id": "arb:uappr:LINK",
+        "label": "approve USDC → bể LINK (arbitrageur)",
+        "hash": "0xfd5d9edd85af080d94b4df556891b274f8ea88fd5aa67ef56848fa7390e5174e",
+        "url": "https://sepolia.etherscan.io/tx/0xfd5d9edd85af080d94b4df556891b274f8ea88fd5aa67ef56848fa7390e5174e",
+        "gas": "128515"
+      },
+      {
+        "id": "t1:ext",
+        "label": "Sốc: giá ngoại sinh WETH → 1,950 USD (setExternalPrice)",
+        "hash": "0x3052158ebda27634f033189419ba884290baf9e787084d91cbae990868fd70ed",
+        "url": "https://sepolia.etherscan.io/tx/0x3052158ebda27634f033189419ba884290baf9e787084d91cbae990868fd70ed",
+        "gas": "34098"
+      },
+      {
+        "id": "t1:pull",
+        "label": "Sốc: bán WETH vào bể, giá bể → 1,950 USD",
+        "hash": "0x3fb16bae3aa986de2e1f3bbc74cc4c8785b386ffeb4db86f0aeb27b92309de31",
+        "url": "https://sepolia.etherscan.io/tx/0x3fb16bae3aa986de2e1f3bbc74cc4c8785b386ffeb4db86f0aeb27b92309de31",
+        "gas": "112190"
+      },
+      {
+        "id": "t1:liq:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E",
+        "label": "Tick 1 · thanh lý 0xF467…6F9E · thu giữ WBTC · trả hộ 10,806 USDC · Π=661",
+        "hash": "0xf9785cb5ea67891c397c4cdb9e1a802754eb29749dfcabac76f72fde90221825",
+        "url": "https://sepolia.etherscan.io/tx/0xf9785cb5ea67891c397c4cdb9e1a802754eb29749dfcabac76f72fde90221825",
+        "gas": "254083"
+      },
+      {
+        "id": "t1:sell:0xF4673cBA11B8cC26375E0C65b074e850f36C6F9E",
+        "label": "Tick 1 · bán WBTC vào bể",
+        "hash": "0x13e931802b9f70b8d4d503ab5d8c370ca65154bc35f0edf2d850df8066d69eb9",
+        "url": "https://sepolia.etherscan.io/tx/0x13e931802b9f70b8d4d503ab5d8c370ca65154bc35f0edf2d850df8066d69eb9",
+        "gas": "100574"
+      },
+      {
+        "id": "t1:arb:WETH",
+        "label": "Tick 1 · arbitrageur kéo bể WETH",
+        "hash": "0xfdb321a747c3ecc4b5634bf945d84f2ab13da1a2ec55474678ec9f747397e946",
+        "url": "https://sepolia.etherscan.io/tx/0xfdb321a747c3ecc4b5634bf945d84f2ab13da1a2ec55474678ec9f747397e946",
+        "gas": "112166"
+      },
+      {
+        "id": "t1:arb:WBTC",
+        "label": "Tick 1 · arbitrageur kéo bể WBTC",
+        "hash": "0xbf5a14d6cd855f99b924704071f0b45f33c1488b10b6521ed424c9bc5e1b8909",
+        "url": "https://sepolia.etherscan.io/tx/0xbf5a14d6cd855f99b924704071f0b45f33c1488b10b6521ed424c9bc5e1b8909",
+        "gas": "112187"
+      },
+      {
+        "id": "t1:arb:LINK",
+        "label": "Tick 1 · arbitrageur kéo bể LINK",
+        "hash": null,
+        "url": null,
+        "gas": "0"
+      },
+      {
+        "id": "t2:arb:WETH",
+        "label": "Tick 2 · arbitrageur kéo bể WETH",
+        "hash": "0x9c21528c275034f09cff8d4a5231f75fb2428fd65b1a292e89aee9e90cbe8f21",
+        "url": "https://sepolia.etherscan.io/tx/0x9c21528c275034f09cff8d4a5231f75fb2428fd65b1a292e89aee9e90cbe8f21",
+        "gas": "112166"
+      },
+      {
+        "id": "t2:arb:WBTC",
+        "label": "Tick 2 · arbitrageur kéo bể WBTC",
+        "hash": "0x05f87d9538dbc6a0e43bd3a7836e2795fab5dc9cf7a4a67d88d97ee76abfc73d",
+        "url": "https://sepolia.etherscan.io/tx/0x05f87d9538dbc6a0e43bd3a7836e2795fab5dc9cf7a4a67d88d97ee76abfc73d",
+        "gas": "112187"
+      },
+      {
+        "id": "t2:arb:LINK",
+        "label": "Tick 2 · arbitrageur kéo bể LINK",
+        "hash": null,
+        "url": null,
+        "gas": "0"
+      },
+      {
+        "id": "t3:arb:WETH",
+        "label": "Tick 3 · arbitrageur kéo bể WETH",
+        "hash": "0xd2cdb3fd8157cd650e6977ce970a033c7ca83f2e3aa2461c94cec870c2570fc3",
+        "url": "https://sepolia.etherscan.io/tx/0xd2cdb3fd8157cd650e6977ce970a033c7ca83f2e3aa2461c94cec870c2570fc3",
+        "gas": "112166"
+      },
+      {
+        "id": "t3:arb:WBTC",
+        "label": "Tick 3 · arbitrageur kéo bể WBTC",
+        "hash": "0x8370bb18f6a49c65b49a6d089a6367a5316e896ce93c2c12ea0889eac6a315d2",
+        "url": "https://sepolia.etherscan.io/tx/0x8370bb18f6a49c65b49a6d089a6367a5316e896ce93c2c12ea0889eac6a315d2",
+        "gas": "112187"
+      },
+      {
+        "id": "t3:arb:LINK",
+        "label": "Tick 3 · arbitrageur kéo bể LINK",
+        "hash": null,
+        "url": null,
+        "gas": "0"
+      },
+      {
+        "id": "t4:arb:WETH",
+        "label": "Tick 4 · arbitrageur kéo bể WETH",
+        "hash": "0x082748f40bcf523bd05c44d1792b11251c55bf1bdcc5065fc8dcdbf0c6ce648d",
+        "url": "https://sepolia.etherscan.io/tx/0x082748f40bcf523bd05c44d1792b11251c55bf1bdcc5065fc8dcdbf0c6ce648d",
+        "gas": "112166"
+      },
+      {
+        "id": "t4:arb:WBTC",
+        "label": "Tick 4 · arbitrageur kéo bể WBTC",
+        "hash": "0xd5f61e28c6f003f1f84cbb368f9db6a3b845c2e552ba374cdd22dd77553ca886",
+        "url": "https://sepolia.etherscan.io/tx/0xd5f61e28c6f003f1f84cbb368f9db6a3b845c2e552ba374cdd22dd77553ca886",
+        "gas": "112187"
+      },
+      {
+        "id": "t4:arb:LINK",
+        "label": "Tick 4 · arbitrageur kéo bể LINK",
+        "hash": null,
+        "url": null,
+        "gas": "0"
+      },
+      {
+        "id": "t5:arb:WETH",
+        "label": "Tick 5 · arbitrageur kéo bể WETH",
+        "hash": "0x52c80c25053183bd29bc9272478c393216fc91ab1882cff9570dfe3684855f18",
+        "url": "https://sepolia.etherscan.io/tx/0x52c80c25053183bd29bc9272478c393216fc91ab1882cff9570dfe3684855f18",
+        "gas": "112166"
+      },
+      {
+        "id": "t5:arb:WBTC",
+        "label": "Tick 5 · arbitrageur kéo bể WBTC",
+        "hash": "0xab5e6cefd0325a3882a814e19b979000c12a25c0019de03809574480a381d79e",
+        "url": "https://sepolia.etherscan.io/tx/0xab5e6cefd0325a3882a814e19b979000c12a25c0019de03809574480a381d79e",
+        "gas": "112187"
+      },
+      {
+        "id": "t5:arb:LINK",
+        "label": "Tick 5 · arbitrageur kéo bể LINK",
+        "hash": null,
+        "url": null,
+        "gas": "0"
+      },
+      {
+        "id": "t6:arb:WETH",
+        "label": "Tick 6 · arbitrageur kéo bể WETH",
+        "hash": "0x054dd4fc18bbb52f702cec14813acded71d5b2a88a030e4d84eede7636829609",
+        "url": "https://sepolia.etherscan.io/tx/0x054dd4fc18bbb52f702cec14813acded71d5b2a88a030e4d84eede7636829609",
+        "gas": "112166"
+      },
+      {
+        "id": "t6:arb:WBTC",
+        "label": "Tick 6 · arbitrageur kéo bể WBTC",
+        "hash": "0xd5cd13a7ea11f0ce052bbdff9411a7ecffa9826cd63e01db215e9219b2d101c1",
+        "url": "https://sepolia.etherscan.io/tx/0xd5cd13a7ea11f0ce052bbdff9411a7ecffa9826cd63e01db215e9219b2d101c1",
+        "gas": "112187"
+      },
+      {
+        "id": "t6:arb:LINK",
+        "label": "Tick 6 · arbitrageur kéo bể LINK",
+        "hash": null,
+        "url": null,
+        "gas": "0"
+      }
+    ]
+  }
+}

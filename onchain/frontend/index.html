@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lan truyền thanh lý chéo trên chuỗi — Demo</title>
+<style>
+  :root { --ink:#111827; --muted:#6b7280; --line:#e5e7eb; --bg:#ffffff; --panel:#f9fafb;
+          --on:#b91c1c; --off:#1d4ed8; --weth:#6366f1; --wbtc:#f59e0b; --link:#059669; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+  header { padding:16px 28px 10px; border-bottom:1px solid var(--line); }
+  h1 { font-size:26px; margin:0 0 4px; }
+  .sub { color:var(--muted); font-size:14px; }
+  .bar { display:flex; flex-wrap:wrap; gap:14px 22px; align-items:center; padding:12px 28px; background:var(--panel); border-bottom:1px solid var(--line); }
+  .bar label { font-size:13px; color:var(--muted); display:flex; align-items:center; gap:6px; }
+  select, input[type=number] { font:inherit; padding:5px 8px; border:1px solid #cbd5e1; border-radius:6px; background:#fff; }
+  input[type=number] { width:76px; }
+  button { font:inherit; padding:7px 16px; border-radius:8px; border:1px solid #111827; background:#111827; color:#fff; cursor:pointer; }
+  button.secondary { background:#fff; color:#111827; }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  .tickbox { display:flex; align-items:center; gap:10px; flex:1; min-width:300px; }
+  .tickbox input[type=range] { flex:1; }
+  .tickval { font-weight:700; font-size:18px; min-width:92px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; padding:18px 28px; }
+  @media (max-width: 1100px) { .grid { grid-template-columns:1fr; } }
+  .panel { border:1px solid var(--line); border-radius:12px; padding:16px; background:#fff; }
+  .panel h2 { font-size:19px; margin:0 0 2px; }
+  .panel .tag { font-size:13px; color:var(--muted); margin-bottom:10px; }
+  .panel.on h2 { color:var(--on); } .panel.off h2 { color:var(--off); }
+  .kpis { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; margin-bottom:10px; }
+  .kpi { background:var(--panel); border-radius:8px; padding:8px 10px; }
+  .kpi .v { font-size:20px; font-weight:700; }
+  .kpi .l { font-size:11.5px; color:var(--muted); }
+  .chart { margin-top:8px; }
+  .chart .ct { font-size:13px; font-weight:600; margin:4px 0 0; display:flex; justify-content:space-between; }
+  .legend { font-weight:400; font-size:12px; color:var(--muted); display:flex; gap:12px; }
+  .legend i { display:inline-block; width:10px; height:3px; margin-right:4px; vertical-align:middle; }
+  svg text { font-size:11px; fill:#6b7280; }
+  .feed { margin-top:10px; border-top:1px dashed var(--line); padding-top:8px; font-size:12.5px; max-height:130px; overflow:auto; }
+  .feed div { padding:2px 0; color:#374151; }
+  .feed .none { color:var(--muted); }
+  .foot { padding:4px 28px 26px; font-size:12.5px; color:var(--muted); }
+  .foot code { background:#f3f4f6; padding:1px 5px; border-radius:4px; }
+  .note { margin:0 28px; padding:9px 14px; border-left:4px solid #f59e0b; background:#fffbeb; font-size:13px; color:#78350f; }
+  .runbox { display:none; gap:10px 14px; align-items:center; flex-wrap:wrap; }
+  .runbox.show { display:flex; }
+  .status { font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Lan truyền thanh lý chéo trên chuỗi (EVM)</h1>
+  <div class="sub" id="sub">Hợp đồng cho vay, bể AMM và oracle chạy trên mạng Hardhat cục bộ; bot thanh lý và Arbitrageur gọi hợp đồng bằng web3.</div>
+</header>
+
+<div class="bar">
+  <label>Cấu hình <select id="preset"></select></label>
+  <div class="tickbox">
+    <button id="play">▶ Chạy</button>
+    <input type="range" id="tick" min="0" max="15" value="0">
+    <span class="tickval" id="tickval">Tick 0</span>
+  </div>
+  <label>Tốc độ <select id="speed"><option value="1400">Chậm</option><option value="800" selected>Vừa</option><option value="400">Nhanh</option></select></label>
+  <div class="runbox" id="runbox">
+    <label>κ <input type="number" id="k" value="0.25" step="0.05" min="0.05" max="1"></label>
+    <label>s <input type="number" id="s" value="0.25" step="0.25" min="0.25" max="4"></label>
+    <label title="Dưới 60 người vay, độ sâu bể vẫn như mô hình nên lan truyền yếu hơn; dùng 60 để trình chiếu">Người vay <input type="number" id="n" value="60" step="10" min="10" max="60"></label>
+    <label>Seed <input type="number" id="seed" value="42" step="1" min="1"></label>
+    <button id="run" class="secondary">Chạy mới trên chuỗi</button>
+    <span class="status" id="status"></span>
+  </div>
+</div>
+
+<div class="note" id="honest">Số liệu từ mạng Hardhat cục bộ (không phải Sepolia); quần thể người vay sinh bằng bộ ngẫu nhiên của JavaScript nên không trùng seed 42 của mô phỏng Python. Đây là minh họa cơ chế, kết luận thống kê vẫn dựa trên ABM nhiều seed.</div>
+
+<div class="grid">
+  <section class="panel on" id="p-amm"></section>
+  <section class="panel off" id="p-external"></section>
+</div>
+<div class="foot" id="foot"></div>
+
+<!--PRESETS-->
+<script>
+"use strict";
+const BASE = { WETH: 3000, WBTC: 60000, LINK: 15 };
+const COLORS = { WETH: "#6366f1", WBTC: "#f59e0b", LINK: "#059669" };
+const GROUPS = ["Nhóm 1 (giữ WETH)", "Nhóm 2", "Nhóm 3"];
+const MODES = [
+  { key: "amm", title: "Kênh oracle BẬT", tag: "Oracle bám giá bể AMM: giá trượt do thanh lý đi vào Health Factor" },
+  { key: "external", title: "Kênh oracle TẮT (đối chứng)", tag: "Oracle dùng giá ngoại sinh: biến động của bể không đi vào Health Factor" },
+];
+const $ = (id) => document.getElementById(id);
+const fmt = (x, d = 0) => Number(x).toLocaleString("vi-VN", { maximumFractionDigits: d, minimumFractionDigits: d });
+
+let presets = [], cur = null, tick = 0, timer = null, serverOk = false;
+
+// ---------- biểu đồ đường SVG (không phụ thuộc thư viện) ----------
+function lineChart({ series, ymin, ymax, upto, yfmt, w = 520, h = 150 }) {
+  const m = { l: 46, r: 10, t: 8, b: 20 }, iw = w - m.l - m.r, ih = h - m.t - m.b;
+  const T = Math.max(...series.map((s) => s.values.length - 1));
+  const X = (i) => m.l + (iw * i) / T, Y = (v) => m.t + ih - (ih * (v - ymin)) / (ymax - ymin || 1);
+  let g = "";
+  for (let k = 0; k <= 4; k++) {
+    const v = ymin + ((ymax - ymin) * k) / 4, y = Y(v);
+    g += `<line x1="${m.l}" x2="${w - m.r}" y1="${y}" y2="${y}" stroke="#eef0f3"/><text x="${m.l - 6}" y="${y + 4}" text-anchor="end">${yfmt(v)}</text>`;
+  }
+  for (let i = 0; i <= T; i += 5) g += `<text x="${X(i)}" y="${h - 5}" text-anchor="middle">${i}</text>`;
+  let paths = "";
+  for (const s of series) {
+    const pts = s.values.slice(0, upto + 1).map((v, i) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`);
+    if (pts.length > 1) paths += `<polyline fill="none" stroke="${s.color}" stroke-width="2.4" stroke-linejoin="round" points="${pts.join(" ")}"/>`;
+    const lv = s.values[upto];
+    if (lv !== undefined) paths += `<circle cx="${X(upto)}" cy="${Y(lv)}" r="3.6" fill="${s.color}"/>`;
+  }
+  return `<svg viewBox="0 0 ${w} ${h}" width="100%" role="img">${g}<line x1="${X(upto)}" x2="${X(upto)}" y1="${m.t}" y2="${m.t + ih}" stroke="#9ca3af" stroke-dasharray="3 3"/>${paths}</svg>`;
+}
+
+// ---------- dữ liệu theo tick ----------
+function series(mode) {
+  const rows = mode.rows, T = rows.length;
+  const idx = (f) => [f(null)].concat(rows.map(f));
+  const price = (a) => [100].concat(rows.map((r) => (100 * r[a]) / BASE[a]));
+  return {
+    WETH: price("WETH"), WBTC: price("WBTC"), LINK: price("LINK"),
+    hf: [0].concat(rows.map((r) => r.hfBelow1)),
+    bad: [0].concat(rows.map((r) => r.badDebt)),
+    liq: [0].concat(rows.map((r) => r.liqCum)),
+  };
+}
+function cum(mode, t) {
+  const ev = mode.events.filter((e) => e.tick <= t);
+  const debt = ev.reduce((a, e) => a + e.debtCovered, 0);
+  const ind = ev.filter((e) => e.group !== 0).reduce((a, e) => a + e.debtCovered, 0);
+  return { n: ev.length, debt, share: debt > 0 ? ind / debt : 0, bonus: ev.reduce((a, e) => a + e.bonus, 0) };
+}
+
+// địa chỉ hợp đồng, có liên kết khám phá khối nếu mạng có (Sepolia)
+function link(explorer, a) { return explorer ? `<a href="${explorer}/address/${a}" target="_blank" rel="noopener"><code>${a}</code></a>` : `<code>${a}</code>`; }
+
+// ---------- vẽ ----------
+function render() {
+  if (!cur) return;
+  const D = cur.data, T = D.amm.rows.length;
+  $("tick").max = T; $("tick").value = tick;
+  $("tickval").textContent = tick === 0 ? "Trước sốc" : `Tick ${tick}/${T}`;
+  const S = { amm: series(D.amm), external: series(D.external) };
+  const badMax = Math.max(1, ...S.amm.bad, ...S.external.bad) * 1.05;
+  const N = D.amm.summary.nBorrowers;
+  for (const M of MODES) {
+    const mode = D[M.key], s = S[M.key], c = cum(mode, tick), r = tick > 0 ? mode.rows[tick - 1] : null;
+    const ev = mode.events.filter((e) => e.tick === tick);
+    const feed = tick === 0 ? '<div class="none">Chưa có cú sốc.</div>'
+      : ev.length === 0 ? '<div class="none">Tick này không có vụ thanh lý nào.</div>'
+      : `<div><b>${ev.length} vụ thanh lý ở tick ${tick}</b></div>` + ev.slice(0, 40).map((e) =>
+          `<div>${GROUPS[e.group]} · thu giữ ${e.asset} · trả hộ ${fmt(e.debtCovered)} USDC · thưởng ${fmt(e.bonus)} · lãi ròng ${fmt(e.profit)}${e.url ? ` · <a href="${e.url}" target="_blank" rel="noopener">giao dịch ↗</a>` : ""}</div>`).join("");
+    $("p-" + M.key).innerHTML = `
+      <h2>${M.title}</h2><div class="tag">${M.tag}</div>
+      <div class="kpis">
+        <div class="kpi"><div class="v">${c.n}</div><div class="l">Vụ thanh lý</div></div>
+        <div class="kpi"><div class="v">${fmt(c.debt / 1000)}k</div><div class="l">Nợ đã thanh lý (USDC)</div></div>
+        <div class="kpi"><div class="v">${fmt(100 * c.share, 1)}%</div><div class="l">Tỷ trọng gián tiếp</div></div>
+        <div class="kpi"><div class="v">${fmt((r ? r.badDebt : 0) / 1000)}k</div><div class="l">Nợ xấu (USDC)</div></div>
+        <div class="kpi"><div class="v">${fmt(c.bonus / 1000, 1)}k</div><div class="l">Thưởng đã trả (USDC)</div></div>
+      </div>
+      <div class="chart"><div class="ct"><span>Giá bể AMM so với giá gốc (%)</span><span class="legend">${["WETH", "WBTC", "LINK"].map((a) => `<span><i style="background:${COLORS[a]}"></i>${a}</span>`).join("")}</span></div>
+        ${lineChart({ series: ["WETH", "WBTC", "LINK"].map((a) => ({ values: s[a], color: COLORS[a] })), ymin: 0, ymax: 100, upto: tick, yfmt: (v) => fmt(v) + "%" })}</div>
+      <div class="chart"><div class="ct"><span>Số vị thế có HF &lt; 1 (trên ${N})</span></div>
+        ${lineChart({ series: [{ values: s.hf, color: "#111827" }], ymin: 0, ymax: N, upto: tick, yfmt: (v) => fmt(v) })}</div>
+      <div class="chart"><div class="ct"><span>Nợ xấu ghi nhận (USDC)</span></div>
+        ${lineChart({ series: [{ values: s.bad, color: "#b91c1c" }], ymin: 0, ymax: badMax, upto: tick, yfmt: (v) => fmt(v / 1000) + "k" })}</div>
+      <div class="feed">${feed}</div>`;
+  }
+  const a = D.amm.summary, p = a.params, ct = a.contracts;
+  const hn = $("honest"); if (hn.dataset.orig === undefined) hn.dataset.orig = hn.textContent;
+  hn.textContent = a.network === "hardhat" || !a.network ? hn.dataset.orig
+    : `Số liệu từ mạng ${a.network}${a.explorer ? " (testnet công khai, mỗi giao dịch có liên kết khám phá khối)" : " (node cục bộ)"}. Chỉ ${a.nBorrowers} người vay nên đây là minh họa cơ chế, không phải mức lan truyền của 60 người vay trong mô phỏng Python; quần thể sinh bằng bộ ngẫu nhiên JavaScript nên không trùng seed 42 của Python; chưa áp ràng buộc tồn đọng và tham gia của Leader.`;
+  $("foot").innerHTML = `Cấu hình: sốc ${fmt(p.SHOCK_PCT * 100)}% lên WETH · κ = ${p.KAPPA} · s = ${p.S} · ${a.nBorrowers} người vay · ${p.TICKS} tick · phí gas thanh lý ${p.GAS_USD} USD (hằng số như mô hình) · mạng <code>${a.network}</code>.<br>
+    Trên chuỗi (kênh BẬT): ${fmt(a.txCount || 0)} giao dịch, ${fmt((a.totalGasUsed || 0) / 1e6, 1)} triệu gas · giao thức ${ct ? link(a.explorer, ct.lending) : "n/a"} · oracle ${ct ? link(a.explorer, ct.oracle) : "n/a"}.<br>
+    Mục tiêu Leader L = nợ xấu + thưởng (w = 1): kênh BẬT ${fmt(a.L || 0)} USDC, kênh TẮT ${fmt(D.external.summary.L || 0)} USDC (cuối ${T} tick). Chưa áp ràng buộc tồn đọng/tham gia, chưa quét lưới 25 ô.`;
+  $("sub").textContent = `Sốc WETH −${fmt(p.SHOCK_PCT * 100)}% · κ = ${p.KAPPA}, s = ${p.S} · ${a.nBorrowers} người vay · hợp đồng cho vay + bể AMM + oracle hai chế độ trên EVM`;
+}
+
+function setPlaying(on) {
+  if (timer) { clearInterval(timer); timer = null; }
+  $("play").textContent = on ? "⏸ Dừng" : "▶ Chạy";
+  if (!on) return;
+  const T = cur.data.amm.rows.length;
+  if (tick >= T) tick = 0;
+  timer = setInterval(() => { if (tick >= T) { setPlaying(false); return; } tick++; render(); if (tick >= T) setPlaying(false); }, Number($("speed").value));
+  render();
+}
+
+function selectPreset(id) {
+  cur = presets.find((p) => p.id === id) || presets[0];
+  tick = 0; setPlaying(false); render();
+}
+function fillSelect() {
+  $("preset").innerHTML = presets.map((p) => `<option value="${p.id}">${p.label}</option>`).join("");
+  if (cur) $("preset").value = cur.id;
+}
+
+// ---------- chạy mới (cần server.js) ----------
+async function runNew() {
+  const body = { kappa: Number($("k").value), s: Number($("s").value), n: Number($("n").value), seed: Number($("seed").value) };
+  $("run").disabled = true; const t0 = Date.now();
+  const tm = setInterval(() => { $("status").textContent = `Đang chạy trên chuỗi Hardhat cục bộ… ${Math.round((Date.now() - t0) / 1000)} giây`; }, 500);
+  try {
+    const r = await fetch("/api/run", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const j = await r.json(); if (!r.ok) throw new Error(j.error || r.statusText);
+    presets.push(j); cur = j; fillSelect(); tick = 0; render();
+    $("status").textContent = `Xong sau ${Math.round((Date.now() - t0) / 1000)} giây.`;
+  } catch (e) { $("status").textContent = "Lỗi: " + e.message; }
+  finally { clearInterval(tm); $("run").disabled = false; }
+}
+
+// ---------- khởi động ----------
+(async function init() {
+  if (window.__PRESETS__) presets = window.__PRESETS__;
+  try {
+    if (!location.protocol.startsWith("http")) throw new Error("mở trực tiếp từ file: dùng dữ liệu nhúng sẵn");
+    const h = await fetch("/api/health"); serverOk = h.ok;
+    if (serverOk && !presets.length) {
+      const list = await (await fetch("/api/presets")).json();
+      for (const it of list) presets.push(await (await fetch("/api/result?id=" + encodeURIComponent(it.id))).json());
+    }
+  } catch (e) { serverOk = false; }
+  if (serverOk) $("runbox").classList.add("show");
+  if (!presets.length) { document.body.insertAdjacentHTML("beforeend", "<p style='padding:28px'>Chưa có dữ liệu. Chạy <code>npm run demo</code> hoặc dùng <code>npm run dashboard</code>.</p>"); return; }
+  cur = presets[0]; fillSelect(); render();
+  $("preset").onchange = (e) => selectPreset(e.target.value);
+  $("play").onclick = () => setPlaying(!timer);
+  $("tick").oninput = (e) => { setPlaying(false); tick = Number(e.target.value); render(); };
+  $("speed").onchange = () => { if (timer) setPlaying(true); };
+  $("run").onclick = runNew;
+  document.addEventListener("keydown", (e) => {
+    if (["INPUT", "SELECT"].includes(document.activeElement.tagName) && e.key !== " ") return;
+    const T = cur.data.amm.rows.length;
+    if (e.key === " ") { e.preventDefault(); setPlaying(!timer); }
+    else if (e.key === "ArrowRight") { setPlaying(false); tick = Math.min(T, tick + 1); render(); }
+    else if (e.key === "ArrowLeft") { setPlaying(false); tick = Math.max(0, tick - 1); render(); }
+    else if (e.key.toLowerCase() === "r") { setPlaying(false); tick = 0; render(); }
+  });
+})();
+</script>
+</body>
+</html>
